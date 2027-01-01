@@ -14,9 +14,14 @@ export function SealGrid({ seals, hideCompleted }: { seals: SealSummary[]; hideC
           <a className="seal-card" href={sealHref(seal.hash)} data-complete={seal.complete}>
             {seal.icon && <img src={BUNGIE_ORIGIN + seal.icon} alt="" width={64} height={64} />}
             <h2>{seal.name}</h2>
-            <p>
-              {seal.complete ? 'Title earned' : percent(seal.fractionComplete)} · {seal.completedTriumphs} of{' '}
-              {seal.triumphsNeeded} Triumphs
+            <div className="card-bar" aria-hidden>
+              <span style={{ width: percent(seal.fractionComplete) }} />
+            </div>
+            <p className="card-status">
+              {seal.complete ? 'Title earned' : percent(seal.fractionComplete)}
+            </p>
+            <p className="card-count">
+              {seal.completedTriumphs} of {seal.triumphsNeeded} Triumphs
             </p>
           </a>
         </li>

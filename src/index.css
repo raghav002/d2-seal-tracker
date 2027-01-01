@@ -1,40 +1,159 @@
-/* Plain, functional layout. The Destiny-styled theme comes in its own ticket. */
+/* Destiny-styled dark theme: deep slate panels, pale text, gold for anything completed. */
+:root {
+  color-scheme: dark;
+  --bg: #0b0f16;
+  --bg-glow: #18202d;
+  --panel: #141a24;
+  --panel-hover: #1b2330;
+  --border: #2a3342;
+  --border-strong: #3b4658;
+  --text: #e8e6e1;
+  --text-muted: #9aa3b2;
+  --accent: #7fb2e5; /* links, focus, in-progress bars */
+  --gold: #d4af37; /* completed */
+  --gold-soft: rgba(212, 175, 55, 0.14);
+  --danger: #e06c6c;
+  --radius: 4px;
+  --gutter: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  font-family: system-ui, sans-serif;
-  background: #fff;
-  color: #111;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.4;
+  color: var(--text);
+  background: radial-gradient(ellipse at top, var(--bg-glow), var(--bg) 60%) fixed, var(--bg);
 }
 
 main {
-  padding: 16px;
   max-width: 1100px;
   margin: 0 auto;
+  padding: var(--gutter);
 }
+
+a {
+  color: var(--accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Section headings in Destiny's spaced capitals. */
+h1,
+h2,
+h3 {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+}
+
+/* ---------- Header ---------- */
+
+.app-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.15rem;
+  letter-spacing: 0.18em;
+}
+
+.refresh {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+button {
+  min-height: 40px;
+  padding: 0 16px;
+  font: inherit;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: var(--panel-hover);
+  border-color: var(--text-muted);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.hide-completed {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  cursor: pointer;
+  color: var(--text);
+}
+
+.hide-completed input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--gold);
+}
+
+/* ---------- Status messages ---------- */
+
+.loading,
+.all-done {
+  color: var(--text-muted);
+}
+
+.error {
+  margin: 12px 0;
+  padding: 10px 14px;
+  background: rgba(224, 108, 108, 0.08);
+  border: 1px solid var(--danger);
+  border-left-width: 4px;
+  border-radius: var(--radius);
+}
+
+.error strong {
+  color: var(--danger);
+}
+
+.error p {
+  margin: 4px 0 0;
+}
+
+/* ---------- Seal grid ---------- */
 
 .seal-grid {
   list-style: none;
+  margin: 0;
   padding: 0;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   gap: 12px;
-}
-
-.seal-card,
-a.seal-card {
-  border: 1px solid #ccc;
-  border-radius: 6px;
-  padding: 12px;
-  text-align: center;
-}
-
-.seal-card h2 {
-  font-size: 1rem;
-  margin: 8px 0 4px;
-}
-
-.seal-card p {
-  margin: 0;
 }
 
 .seal-grid li {
@@ -42,39 +161,151 @@ a.seal-card {
 }
 
 a.seal-card {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   width: 100%;
+  padding: 14px 12px 12px;
+  text-align: center;
   color: inherit;
   text-decoration: none;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition:
+    background 0.15s,
+    border-color 0.15s;
+}
+
+a.seal-card:hover {
+  background: var(--panel-hover);
+  border-color: var(--border-strong);
+}
+
+.seal-card img {
+  width: 64px;
+  height: 64px;
+}
+
+.seal-card h2 {
+  margin: 8px 0 10px;
+  font-size: 0.85rem;
+  min-height: 2.4em; /* keeps bars aligned across one- and two-line names */
+  display: flex;
+  align-items: center;
+}
+
+.card-bar {
+  width: 100%;
+  height: 4px;
+  background: var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.card-bar span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+
+.card-status {
+  margin: 8px 0 0;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.card-count {
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Earned Titles: gold, quieter, at the end of the grid. */
+.seal-card[data-complete='true'] {
+  border-color: var(--gold);
+  background: linear-gradient(var(--gold-soft), transparent 70%), var(--panel);
+  opacity: 0.8;
+}
+
+.seal-card[data-complete='true'] .card-bar span {
+  background: var(--gold);
+}
+
+.seal-card[data-complete='true'] .card-status {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+}
+
+/* ---------- Seal detail ---------- */
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
 }
 
 .seal-header {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin: 12px 0;
+  gap: 14px;
+  margin: 8px 0 16px;
+  padding: 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.seal-header img {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
 }
 
 .seal-header h2 {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+}
+
+.seal-header p {
   margin: 0;
+  color: var(--text-muted);
+}
+
+.seal-header .needed-note {
+  margin-top: 4px;
+  font-size: 0.85rem;
 }
 
 .triumph-list,
-.objective-list {
+.objective-list,
+.collectible-list {
   list-style: none;
-  padding: 0;
   margin: 0;
+  padding: 0;
 }
 
 .triumph {
   display: flex;
   gap: 12px;
-  padding: 12px 0;
-  border-top: 1px solid #ddd;
+  padding: 14px;
+  margin-bottom: 8px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--border-strong);
+  border-radius: var(--radius);
 }
 
-.triumph[data-complete='true'] {
-  opacity: 0.6;
+.triumph > img {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
 }
 
 .triumph-body {
@@ -83,125 +314,138 @@ a.seal-card {
 }
 
 .triumph h3 {
-  margin: 0;
-  font-size: 1rem;
-}
-
-.triumph-description {
-  margin: 4px 0 8px;
-  font-size: 0.9rem;
-}
-
-.done-label {
-  font-size: 0.75rem;
-  font-weight: normal;
-}
-
-.objective-list li {
-  padding: 2px 0;
-}
-
-.progress {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 0.9rem;
-}
-
-.progress progress {
-  flex: 1;
-  max-width: 240px;
-}
-
-.app-header {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
-
-.refresh {
-  display: flex;
-  align-items: center;
-  gap: 8px;
+  gap: 4px 6px;
+  margin: 0;
   font-size: 0.9rem;
 }
 
-.error {
-  border: 1px solid #c33;
-  border-radius: 6px;
-  padding: 8px 12px;
-  margin: 12px 0;
+.triumph-description {
+  margin: 4px 0 10px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
 }
 
-.error p {
-  margin: 4px 0 0;
-}
-
-.character-label {
-  margin-left: 6px;
-  padding: 0 6px;
-  border: 1px solid currentColor;
-  border-radius: 10px;
-  font-size: 0.75rem;
-  font-weight: normal;
-}
-
-.secret-label {
-  margin-left: 6px;
-  padding: 0 6px;
-  border: 1px dashed currentColor;
-  border-radius: 10px;
-  font-size: 0.75rem;
-  font-weight: normal;
-  font-style: italic;
-}
-
-.unavailable-label {
-  margin-left: 6px;
-  font-size: 0.75rem;
-  font-weight: normal;
+.triumph[data-complete='true'] {
+  border-left-color: var(--gold);
+  opacity: 0.75;
 }
 
 .triumph[data-unavailable='true'] {
   opacity: 0.45;
 }
 
-.needed-note {
-  margin: 4px 0 0;
-  font-size: 0.85rem;
-}
-
-.seal-card[data-complete='true'] {
-  opacity: 0.6;
-}
-
-.hide-completed {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  cursor: pointer;
-}
-
-.collectible-summary {
-  margin: 0 0 4px;
-  font-size: 0.9rem;
+/* Tags next to a Triumph's name. */
+.done-label,
+.secret-label,
+.character-label,
+.unavailable-label {
+  padding: 1px 7px;
+  font-size: 0.68rem;
   font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+  border-radius: 10px;
+  white-space: nowrap;
 }
 
-.collectible-list {
-  list-style: none;
-  padding: 0;
+.done-label {
+  color: var(--gold);
+}
+
+.secret-label {
+  color: #c39bff;
+  border-style: dashed;
+}
+
+.character-label {
+  color: var(--accent);
+}
+
+.unavailable-label {
+  color: var(--text-muted);
+}
+
+/* Objectives and counters. */
+.objective-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  padding: 3px 0;
+  font-size: 0.9rem;
+}
+
+.objective-list li[data-complete='true'] > span:first-child {
+  color: var(--gold);
+}
+
+.progress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.progress progress {
+  flex: 1 1 140px;
+  max-width: 280px;
+  height: 6px;
+  appearance: none;
+  border: none;
+  border-radius: 3px;
+  background: var(--border);
+  overflow: hidden;
+}
+
+.progress progress::-webkit-progress-bar {
+  background: var(--border);
+}
+
+.progress progress::-webkit-progress-value {
+  background: var(--accent);
+}
+
+.progress progress::-moz-progress-bar {
+  background: var(--accent);
+}
+
+.triumph[data-complete='true'] .progress progress::-webkit-progress-value {
+  background: var(--gold);
+}
+
+.triumph[data-complete='true'] .progress progress::-moz-progress-bar {
+  background: var(--gold);
+}
+
+/* Collector Triumphs. */
+.collectible-summary {
   margin: 0 0 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 
 .collectible {
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 3px 0;
+  gap: 10px;
+  padding: 5px 0;
   font-size: 0.9rem;
+  border-top: 1px solid var(--border);
+}
+
+.collectible img {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border: 1px solid var(--border-strong);
 }
 
 .collectible > div {
@@ -210,11 +454,49 @@ a.seal-card {
   min-width: 0;
 }
 
+.collectible[data-acquired='true'] > div > span > span {
+  color: var(--gold);
+}
+
 .collectible-source {
-  opacity: 0.75;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
 }
 
 .collectible-set details summary {
+  min-height: 32px;
+  display: flex;
+  align-items: center;
   cursor: pointer;
   font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 480px) {
+  .seal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .seal-card img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .triumph {
+    padding: 12px 10px;
+    gap: 10px;
+  }
+
+  .triumph > img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .seal-header img {
+    width: 56px;
+    height: 56px;
+  }
 }

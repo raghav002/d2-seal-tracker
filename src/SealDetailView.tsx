@@ -13,7 +13,7 @@ export function SealDetailView({ detail, hideCompleted }: { detail: SealDetail |
   if (!detail) {
     return (
       <>
-        <a href={gridHref}>← All Seals</a>
+        <a className="back-link" href={gridHref}>← All Seals</a>
         <p>That Seal isn't one you can still earn.</p>
       </>
     );
@@ -22,7 +22,7 @@ export function SealDetailView({ detail, hideCompleted }: { detail: SealDetail |
   const shown = hideCompleted ? triumphs.filter((t) => !t.complete) : triumphs;
   return (
     <>
-      <a href={gridHref}>← All Seals</a>
+      <a className="back-link" href={gridHref}>← All Seals</a>
       <header className="seal-header">
         {seal.icon && <img src={BUNGIE_ORIGIN + seal.icon} alt="" width={64} height={64} />}
         <div>
