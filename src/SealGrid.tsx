@@ -11,7 +11,7 @@ export function SealGrid({ seals }: { seals: SealSummary[] }) {
             {seal.icon && <img src={BUNGIE_ORIGIN + seal.icon} alt="" width={64} height={64} />}
             <h2>{seal.name}</h2>
             <p>
-              {percent(seal.fractionComplete)} · {seal.completedTriumphs}/{seal.totalTriumphs} Triumphs
+              {percent(seal.fractionComplete)} · {seal.completedTriumphs} of {seal.triumphsNeeded} Triumphs
             </p>
           </a>
         </li>

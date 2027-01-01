@@ -52,14 +52,44 @@ describe('buildSealGrid', () => {
     expect(beyondLight.icon).toMatch(/^\/common\/destiny2_content\/icons\/.+\.png$/);
   });
 
-  it('computes % complete as the share of Triumphs complete', () => {
-    const beyondLight = buildSealGrid(input({ profileRecords: firstNComplete(BEYOND_LIGHT, 4) })).find(
-      (s) => s.hash === BEYOND_LIGHT,
-    )!;
+  describe('progress toward the Title', () => {
+    const titleOf = (sealHash: number) => nodes[sealHash].completionRecordHash!;
+    /** The Title record's live state: one objective counting Triumphs done out of needed. */
+    const titleRecord = (progress: number, completionValue: number) => ({
+      state: progress >= completionValue ? RecordState.CanEquipTitle | RecordState.RecordRedeemed : notDone.state,
+      objectives: [{ objectiveHash: 1, progress, completionValue, complete: progress >= completionValue }],
+    });
+    const sealIn = (profileRecords: RecordComponentMap, sealHash: number) =>
+      buildSealGrid(input({ profileRecords })).find((s) => s.hash === sealHash)!;
 
-    expect(beyondLight.totalTriumphs).toBe(11);
-    expect(beyondLight.completedTriumphs).toBe(4);
-    expect(beyondLight.fractionComplete).toBeCloseTo(4 / 11);
+    it("uses the Title's own count, which can need fewer Triumphs than the Seal lists", () => {
+      // Like Crucible live: 12 listed, the Title needs 6 and counts 4 done.
+      const seal = sealIn({ ...firstNComplete(LAST_WISH, 2), [titleOf(LAST_WISH)]: titleRecord(4, 6) }, LAST_WISH);
+
+      expect(seal.triumphsNeeded).toBe(6);
+      expect(seal.completedTriumphs).toBe(4);
+      expect(seal.fractionComplete).toBeCloseTo(4 / 6);
+      expect(seal.complete).toBe(false);
+    });
+
+    it('counts a Seal complete once its Title is, even with listed Triumphs left undone', () => {
+      // Like Champ live: Title 8/8 earned while most listed Triumphs show incomplete.
+      const seal = sealIn({ ...firstNComplete(LAST_WISH, 0), [titleOf(LAST_WISH)]: titleRecord(8, 8) }, LAST_WISH);
+
+      expect(seal.complete).toBe(true);
+      expect(seal.fractionComplete).toBe(1);
+      expect(seal.completedTriumphs).toBe(8);
+    });
+
+    it('falls back to the share of Triumphs complete when the Title record has no state', () => {
+      const seal = sealIn(firstNComplete(BEYOND_LIGHT, 4), BEYOND_LIGHT);
+
+      expect(seal.triumphsNeeded).toBe(11);
+      expect(seal.completedTriumphs).toBe(4);
+      expect(seal.fractionComplete).toBeCloseTo(4 / 11);
+      expect(seal.complete).toBe(false);
+      expect(sealIn(firstNComplete(BEYOND_LIGHT, 11), BEYOND_LIGHT).complete).toBe(true);
+    });
   });
 
   it('counts a Triumph with missing progress data as not complete', () => {

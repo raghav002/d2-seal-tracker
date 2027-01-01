@@ -157,3 +157,18 @@ a.seal-card {
   font-weight: normal;
   font-style: italic;
 }
+
+.unavailable-label {
+  margin-left: 6px;
+  font-size: 0.75rem;
+  font-weight: normal;
+}
+
+.triumph[data-unavailable='true'] {
+  opacity: 0.45;
+}
+
+.needed-note {
+  margin: 4px 0 0;
+  font-size: 0.85rem;
+}

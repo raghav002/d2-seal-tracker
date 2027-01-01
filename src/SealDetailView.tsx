@@ -21,8 +21,14 @@ export function SealDetailView({ detail }: { detail: SealDetail | undefined }) {
         <div>
           <h2>{seal.name}</h2>
           <p>
-            {percent(seal.fractionComplete)} · {seal.completedTriumphs}/{seal.totalTriumphs} Triumphs
+            {percent(seal.fractionComplete)} · {seal.completedTriumphs} of {seal.triumphsNeeded} Triumphs
+            {seal.complete && ' · Title earned'}
           </p>
+          {seal.triumphsNeeded < triumphs.length && (
+            <p className="needed-note">
+              The Title needs {seal.triumphsNeeded} of the {triumphs.length} Triumphs listed.
+            </p>
+          )}
         </div>
       </header>
       <ul className="triumph-list">
@@ -36,11 +42,16 @@ export function SealDetailView({ detail }: { detail: SealDetail | undefined }) {
 
 function Triumph({ triumph }: { triumph: TriumphView }) {
   return (
-    <li className="triumph" data-complete={triumph.complete}>
+    <li className="triumph" data-complete={triumph.complete} data-unavailable={triumph.unavailable}>
       {triumph.icon && <img src={BUNGIE_ORIGIN + triumph.icon} alt="" width={48} height={48} />}
       <div className="triumph-body">
         <h3>
           {triumph.name} {triumph.complete && <span className="done-label">Complete</span>}
+          {triumph.unavailable && (
+            <span className="unavailable-label" title="Hidden in-game, usually a past season's or event's Triumph. It doesn't count toward the Title.">
+              Not currently available
+            </span>
+          )}
           {triumph.secret && (
             <span className="secret-label" title="Hidden in-game until discovered">
               Secret
