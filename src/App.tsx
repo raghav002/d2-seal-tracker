@@ -55,7 +55,9 @@ export function App() {
   );
 
   // Each screen starts at the top, like a page navigation.
-  useEffect(() => window.scrollTo(0, 0), [route.page, route.page === 'seal' ? route.sealHash : 0]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [route.page, route.page === 'seal' ? route.sealHash : 0]);
 
   if ('problems' in config) {
     return (
