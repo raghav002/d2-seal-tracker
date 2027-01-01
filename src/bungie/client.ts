@@ -1,6 +1,7 @@
 // Thin wrapper around the Bungie.net HTTP API. No business logic lives here.
 import type {
   BungieResponse,
+  ChecklistTable,
   CollectibleTable,
   CoreSettings,
   ManifestInfo,
@@ -19,6 +20,7 @@ export interface DefinitionTables {
   DestinyRecordDefinition: RecordTable;
   DestinyObjectiveDefinition: ObjectiveTable;
   DestinyCollectibleDefinition: CollectibleTable;
+  DestinyChecklistDefinition: ChecklistTable;
 }
 
 export class BungieApiError extends Error {
@@ -44,8 +46,8 @@ export interface Player {
   displayName: string;
 }
 
-/** Profile components: 100 Profiles, 200 Characters, 800 Collectibles, 900 Records. */
-const PROFILE_COMPONENTS = [100, 200, 800, 900];
+/** Profile components: 100 Profiles, 104 ProfileProgression, 200 Characters, 202 CharacterProgressions, 800 Collectibles, 900 Records. */
+const PROFILE_COMPONENTS = [100, 104, 200, 202, 800, 900];
 
 export class BungieClient {
   constructor(private readonly apiKey: string) {}

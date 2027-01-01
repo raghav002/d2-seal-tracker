@@ -1,12 +1,18 @@
 import { BungieClient, type DefinitionTables, type Player } from './bungie/client';
 import { cachedDefinitionTable } from './bungie/definitionCache';
 import type { ManifestInfo } from './bungie/types';
+import checklistTriumphMap from './progress/checklistTriumphs.json';
 import collectorBadgeMap from './progress/collectorBadges.json';
 import type { SealDetailInput } from './progress/sealProgress';
 
 /** Collector Triumph hash -> Badge hash, from the reviewed, committed mapping file. */
 const collectorBadges: Record<string, number> = Object.fromEntries(
   collectorBadgeMap.mappings.map((m) => [m.triumphHash, m.badgeHash]),
+);
+
+/** Counter-only Triumph hash -> the checklist that itemises it, from the reviewed mapping file. */
+const checklistTriumphs: Record<string, number> = Object.fromEntries(
+  checklistTriumphMap.mappings.map((m) => [m.triumphHash, m.checklistHash]),
 );
 
 export interface TrackerData {
@@ -25,11 +31,12 @@ export async function loadTrackerData(apiKey: string, bungieName: string): Promi
     client.getManifest(),
     client.findPlayer(bungieName),
   ]);
-  const [presentationNodes, records, objectives, collectibles, profile] = await Promise.all([
+  const [presentationNodes, records, objectives, collectibles, checklists, profile] = await Promise.all([
     definitions(client, manifest, 'DestinyPresentationNodeDefinition'),
     definitions(client, manifest, 'DestinyRecordDefinition'),
     definitions(client, manifest, 'DestinyObjectiveDefinition'),
     definitions(client, manifest, 'DestinyCollectibleDefinition'),
+    definitions(client, manifest, 'DestinyChecklistDefinition'),
     loadProfileState(client, player),
   ]);
 
@@ -42,6 +49,8 @@ export async function loadTrackerData(apiKey: string, bungieName: string): Promi
       objectives,
       collectibles,
       collectorBadges,
+      checklists,
+      checklistTriumphs,
       ...profile,
     },
     profileFetchedAt: new Date(),
@@ -67,5 +76,11 @@ async function loadProfileState(client: BungieClient, player: Player) {
     characters: profile.characters?.data,
     profileCollectibles: profile.profileCollectibles?.data?.collectibles,
     characterCollectibles: profile.characterCollectibles?.data,
+    profileChecklists: profile.profileProgression?.data?.checklists,
+    characterChecklists: profile.characterProgressions?.data
+      ? Object.fromEntries(
+          Object.entries(profile.characterProgressions.data).map(([id, c]) => [id, c.checklists ?? {}]),
+        )
+      : undefined,
   } satisfies Partial<SealDetailInput>;
 }

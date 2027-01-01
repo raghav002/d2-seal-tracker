@@ -496,3 +496,125 @@ a.seal-card:hover {
     height: 56px;
   }
 }
+
+/* ---------- Page tabs ---------- */
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin: 0 0 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.tabs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  color: var(--text-muted);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+.tabs a:hover {
+  color: var(--text);
+}
+
+.tabs a[aria-current='page'] {
+  color: var(--text);
+  border-bottom-color: var(--gold);
+}
+
+/* ---------- Collectibles (checklists) ---------- */
+
+.page-intro {
+  margin: 0 0 16px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.checklist-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 12px;
+}
+
+.checklist {
+  padding: 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--border-strong);
+  border-radius: var(--radius);
+}
+
+.checklist[data-complete='true'] {
+  border-left-color: var(--gold);
+  opacity: 0.75;
+}
+
+.checklist[data-complete='true'] .card-bar span {
+  background: var(--gold);
+}
+
+.checklist-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+
+.checklist-head h2 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.checklist-count {
+  margin-left: auto;
+  font-weight: 700;
+}
+
+.checklist-description {
+  margin: 4px 0 8px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.checklist .card-bar {
+  margin: 8px 0 10px;
+}
+
+.checklist-entries {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 4px 12px;
+  font-size: 0.85rem;
+}
+
+.checklist-entries li[data-found='true'] {
+  color: var(--text-muted);
+}
+
+.checklist-entries li[data-found='true'] > span {
+  color: var(--gold);
+}
+
+@media (max-width: 480px) {
+  .checklist-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .checklist-entries {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

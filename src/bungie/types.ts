@@ -73,6 +73,21 @@ export const CollectibleState = {
 
 export type CollectibleComponentMap = Record<string, { state: number }>;
 
+export interface ChecklistDefinition {
+  hash: number;
+  displayProperties: DisplayProperties;
+  /** 0 = profile-wide, 1 = tracked per character. */
+  scope: number;
+  /** Entries carry only a name (e.g. "Rabbit #1"): no location or icon. */
+  entries: { hash: number; displayProperties: DisplayProperties }[];
+  redacted: boolean;
+}
+
+export type ChecklistTable = Record<string, ChecklistDefinition>;
+
+/** Checklist hash -> entry hash -> found. */
+export type ChecklistStateMap = Record<string, Record<string, boolean>>;
+
 /** DestinyRecordState bit flags. */
 export const RecordState = {
   RecordRedeemed: 1,
@@ -116,6 +131,11 @@ export interface ProfileResponse {
   };
   characters?: {
     data?: Record<string, { characterId: string; classType: number }>;
+    privacy: number;
+  };
+  profileProgression?: { data?: { checklists: ChecklistStateMap }; privacy: number };
+  characterProgressions?: {
+    data?: Record<string, { checklists?: ChecklistStateMap }>;
     privacy: number;
   };
   profileCollectibles?: { data?: { collectibles: CollectibleComponentMap }; privacy: number };
