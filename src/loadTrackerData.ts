@@ -1,4 +1,6 @@
-import { BungieClient, type Player } from './bungie/client';
+import { BungieClient, type DefinitionTables, type Player } from './bungie/client';
+import { cachedDefinitionTable } from './bungie/definitionCache';
+import type { ManifestInfo } from './bungie/types';
 import type { SealDetailInput } from './progress/sealProgress';
 
 export interface TrackerData {
@@ -18,9 +20,9 @@ export async function loadTrackerData(apiKey: string, bungieName: string): Promi
     client.findPlayer(bungieName),
   ]);
   const [presentationNodes, records, objectives, profile] = await Promise.all([
-    client.getDefinitionTable(manifest, 'DestinyPresentationNodeDefinition'),
-    client.getDefinitionTable(manifest, 'DestinyRecordDefinition'),
-    client.getDefinitionTable(manifest, 'DestinyObjectiveDefinition'),
+    definitions(client, manifest, 'DestinyPresentationNodeDefinition'),
+    definitions(client, manifest, 'DestinyRecordDefinition'),
+    definitions(client, manifest, 'DestinyObjectiveDefinition'),
     loadProfileState(client, player),
   ]);
 
@@ -35,6 +37,11 @@ export async function loadTrackerData(apiKey: string, bungieName: string): Promi
     },
     profileFetchedAt: new Date(),
   };
+}
+
+/** A definition table from the browser cache when it matches the current manifest version. */
+function definitions<K extends keyof DefinitionTables>(client: BungieClient, manifest: ManifestInfo, table: K) {
+  return cachedDefinitionTable(table, manifest.version, () => client.getDefinitionTable(manifest, table));
 }
 
 /** Refresh: re-fetch only the player's profile, keeping the definitions already loaded. */
