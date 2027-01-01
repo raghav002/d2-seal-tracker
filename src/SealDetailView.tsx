@@ -3,7 +3,7 @@ import type { ObjectiveView, SealDetail, TriumphView } from './progress/sealProg
 import { percent } from './SealGrid';
 import { gridHref } from './useHashRoute';
 
-export function SealDetailView({ detail }: { detail: SealDetail | undefined }) {
+export function SealDetailView({ detail, hideCompleted }: { detail: SealDetail | undefined; hideCompleted: boolean }) {
   if (!detail) {
     return (
       <>
@@ -13,6 +13,7 @@ export function SealDetailView({ detail }: { detail: SealDetail | undefined }) {
     );
   }
   const { seal, triumphs } = detail;
+  const shown = hideCompleted ? triumphs.filter((t) => !t.complete) : triumphs;
   return (
     <>
       <a href={gridHref}>← All Seals</a>
@@ -31,8 +32,11 @@ export function SealDetailView({ detail }: { detail: SealDetail | undefined }) {
           )}
         </div>
       </header>
+      {hideCompleted && shown.length === 0 && (
+        <p className="all-done">Every Triumph here is complete. Turn off "Hide completed" to see them.</p>
+      )}
       <ul className="triumph-list">
-        {triumphs.map((t) => (
+        {shown.map((t) => (
           <Triumph key={t.hash} triumph={t} />
         ))}
       </ul>

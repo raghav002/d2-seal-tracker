@@ -127,18 +127,40 @@ describe('buildSealGrid', () => {
     expect(grid.find((s) => s.hash === WITCH_QUEEN)!.completedTriumphs).toBe(1);
   });
 
-  it('sorts Seals by % complete, highest first', () => {
+  it('sorts Seals by % complete, highest first, with earned Titles last', () => {
     const grid = buildSealGrid(
       input({
         profileRecords: {
           ...firstNComplete(LAST_WISH, 4), // 25%
           ...firstNComplete(WITCH_QUEEN, 8), // 89%
-          ...firstNComplete(BEYOND_LIGHT, 11), // 100%
+          ...firstNComplete(BEYOND_LIGHT, 11), // 100%: Title earned
           ...firstNComplete(UNDERTAKER, 5), // 50%
         },
       }),
     );
 
-    expect(grid.map((s) => s.hash)).toEqual([BEYOND_LIGHT, WITCH_QUEEN, UNDERTAKER, LAST_WISH]);
+    expect(grid.map((s) => s.hash)).toEqual([WITCH_QUEEN, UNDERTAKER, LAST_WISH, BEYOND_LIGHT]);
+    expect(grid.at(-1)!.complete).toBe(true);
+  });
+
+  it('sorts an earned Title last even when another Seal has a higher %', () => {
+    // A Title can be earned without every listed Triumph (it may need fewer than the Seal lists),
+    // so its % isn't what decides order: being complete is.
+    const titleOf = (sealHash: number) => nodes[sealHash].completionRecordHash!;
+    const grid = buildSealGrid(
+      input({
+        profileRecords: {
+          ...firstNComplete(WITCH_QUEEN, 8), // 89%, not earned
+          ...firstNComplete(LAST_WISH, 1),
+          [titleOf(LAST_WISH)]: {
+            state: RecordState.RecordRedeemed,
+            objectives: [{ objectiveHash: 1, progress: 4, completionValue: 4, complete: true }],
+          },
+        },
+      }),
+    );
+
+    expect(grid[0].hash).toBe(WITCH_QUEEN);
+    expect(grid.at(-1)!.hash).toBe(LAST_WISH);
   });
 });

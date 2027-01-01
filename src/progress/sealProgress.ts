@@ -69,8 +69,8 @@ export function buildSealGrid(input: SealProgressInput): SealSummary[] {
       };
     });
 
-  // Stable sort: ties keep Bungie's own order.
-  return seals.sort((a, b) => b.fractionComplete - a.fractionComplete);
+  // Earned Titles go last; the rest closest-to-done first. Stable: ties keep Bungie's order.
+  return seals.sort((a, b) => Number(a.complete) - Number(b.complete) || b.fractionComplete - a.fractionComplete);
 }
 
 /**

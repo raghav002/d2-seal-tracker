@@ -6,6 +6,7 @@ import { buildSealDetail, buildSealGrid, checkProgressAvailability } from './pro
 import { SealDetailView } from './SealDetailView';
 import { SealGrid } from './SealGrid';
 import { useHashRoute } from './useHashRoute';
+import { useHideCompleted } from './useHideCompleted';
 
 interface LoadState {
   data?: TrackerData;
@@ -18,6 +19,7 @@ export function App() {
   const config = readConfig();
   const route = useHashRoute();
   const [state, setState] = useState<LoadState>({ busy: 'initial' });
+  const [hideCompleted, setHideCompleted] = useHideCompleted();
 
   const apiKey = 'apiKey' in config ? config.apiKey : undefined;
   const bungieName = 'bungieName' in config ? config.bungieName : undefined;
@@ -82,6 +84,10 @@ export function App() {
             <button type="button" onClick={refresh} disabled={state.busy !== undefined}>
               {state.busy ? 'Refreshing…' : 'Refresh'}
             </button>
+            <label className="hide-completed">
+              <input type="checkbox" checked={hideCompleted} onChange={(e) => setHideCompleted(e.target.checked)} /> Hide
+              completed
+            </label>
             {data && (
               <span className="updated">
                 {data.player.displayName} · updated {data.profileFetchedAt.toLocaleTimeString([], { timeStyle: 'short' })}
@@ -117,7 +123,11 @@ export function App() {
 
       {data &&
         availability?.available &&
-        (route.page === 'grid' ? <SealGrid seals={seals} /> : <SealDetailView detail={detail} />)}
+        (route.page === 'grid' ? (
+          <SealGrid seals={seals} hideCompleted={hideCompleted} />
+        ) : (
+          <SealDetailView detail={detail} hideCompleted={hideCompleted} />
+        ))}
     </main>
   );
 }

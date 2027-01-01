@@ -172,3 +172,14 @@ a.seal-card {
   margin: 4px 0 0;
   font-size: 0.85rem;
 }
+
+.seal-card[data-complete='true'] {
+  opacity: 0.6;
+}
+
+.hide-completed {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
