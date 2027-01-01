@@ -159,6 +159,17 @@ describe('buildSealDetail', () => {
     expect(t.breakdown).toMatchObject({ kind: 'counter', counter: { progress: 0, completionValue: 7 } });
   });
 
+  it('marks an Invisible Triumph as not currently available', () => {
+    // Live state for a past season's Triumph: Invisible | ObjectiveNotCompleted (20).
+    const detail = buildSealDetail(
+      input({ [MASTERFUL_SABOTEUR]: { state: RecordState.Invisible | incomplete }, [TRAINING_COMPLETE]: { state: incomplete } }),
+      BEYOND_LIGHT,
+    );
+
+    expect(triumph(detail, MASTERFUL_SABOTEUR).unavailable).toBe(true);
+    expect(triumph(detail, TRAINING_COMPLETE).unavailable).toBe(false);
+  });
+
   describe('Secret Triumphs', () => {
     it('shows the real name and description, marked secret, while the game hides it', () => {
       // Live state for an undiscovered secret: Obscured | ObjectiveNotCompleted (12).

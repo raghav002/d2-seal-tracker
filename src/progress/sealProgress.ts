@@ -28,10 +28,17 @@ export interface SealSummary {
   name: string;
   description: string;
   icon: string | undefined;
+  /** Triumphs done that count toward the Title. */
   completedTriumphs: number;
-  totalTriumphs: number;
-  /** 0–1 share of the Seal's Triumphs that are complete. */
+  /**
+   * Triumphs the Title needs. Often fewer than the Seal lists: Invisible Triumphs don't count,
+   * and some Seals let you pick (e.g. any 12 of Monument of Triumph's 17).
+   */
+  triumphsNeeded: number;
+  /** 0–1 progress toward the Title. */
   fractionComplete: number;
+  /** The Title is earned. */
+  complete: boolean;
 }
 
 /**
@@ -49,22 +56,51 @@ export function buildSealGrid(input: SealProgressInput): SealSummary[] {
     .map(({ presentationNodeHash }) => input.presentationNodes[presentationNodeHash])
     .filter((node) => node !== undefined)
     .map((node): SealSummary => {
-      const triumphHashes = node.children.records.map((r) => r.recordHash);
-      const completedTriumphs = triumphHashes.filter((hash) => isTriumphComplete(hash, input)).length;
-      const totalTriumphs = triumphHashes.length;
+      const { completedTriumphs, triumphsNeeded, complete } = sealCompletion(node, input);
       return {
         hash: node.hash,
         name: node.displayProperties.name,
         description: node.displayProperties.description,
         icon: node.displayProperties.hasIcon ? node.displayProperties.icon : undefined,
         completedTriumphs,
-        totalTriumphs,
-        fractionComplete: totalTriumphs === 0 ? 0 : completedTriumphs / totalTriumphs,
+        triumphsNeeded,
+        fractionComplete: complete ? 1 : triumphsNeeded === 0 ? 0 : completedTriumphs / triumphsNeeded,
+        complete,
       };
     });
 
   // Stable sort: ties keep Bungie's own order.
   return seals.sort((a, b) => b.fractionComplete - a.fractionComplete);
+}
+
+/**
+ * Progress toward a Seal's Title. The Title record (the Seal's completionRecordHash) carries
+ * Bungie's own count: one objective of Triumphs done out of Triumphs needed. Without that
+ * record's state, fall back to counting the Seal's Triumphs.
+ */
+function sealCompletion(
+  node: PresentationNodeTable[string],
+  input: SealProgressInput,
+): { completedTriumphs: number; triumphsNeeded: number; complete: boolean } {
+  const title = node.completionRecordHash
+    ? pickRecordComponent(node.completionRecordHash, input).component
+    : undefined;
+  const counter = title?.objectives?.[0];
+  if (title && counter && counter.completionValue > 0) {
+    const completedTriumphs = Math.min(counter.progress ?? 0, counter.completionValue);
+    return {
+      completedTriumphs,
+      triumphsNeeded: counter.completionValue,
+      complete: isComplete(title) || completedTriumphs >= counter.completionValue,
+    };
+  }
+  const triumphHashes = node.children.records.map((r) => r.recordHash);
+  const completedTriumphs = triumphHashes.filter((hash) => isTriumphComplete(hash, input)).length;
+  return {
+    completedTriumphs,
+    triumphsNeeded: triumphHashes.length,
+    complete: triumphHashes.length > 0 && completedTriumphs === triumphHashes.length,
+  };
 }
 
 export type ProgressAvailability =
@@ -114,6 +150,11 @@ export interface TriumphView {
    * real name and description, which come straight from the definition; this marks it as secret.
    */
   secret: boolean;
+  /**
+   * Bungie marks this Triumph Invisible: the game hides it entirely, typically a past season's
+   * or event's Triumph. It doesn't count toward the Title.
+   */
+  unavailable: boolean;
   /** For per-character Triumphs: the character whose progress is shown (the one furthest along). */
   character?: { characterId: string; className: string };
 }
@@ -150,6 +191,7 @@ function buildTriumph(def: RecordDefinition, input: SealDetailInput): TriumphVie
     icon: def.displayProperties.hasIcon ? def.displayProperties.icon : undefined,
     complete,
     secret: component !== undefined && (component.state & RecordState.Obscured) !== 0,
+    unavailable: component !== undefined && (component.state & RecordState.Invisible) !== 0,
     breakdown: buildBreakdown(def, component, complete, input.objectives),
     ...(characterId && {
       character: { characterId, className: (classType !== undefined && CLASS_NAMES[classType]) || 'Character' },
