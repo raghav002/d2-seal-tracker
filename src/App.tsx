@@ -28,11 +28,16 @@ export function App() {
     };
   }, [apiKey, bungieName]);
 
-  if ('missing' in config) {
+  if ('problems' in config) {
     return (
       <main>
         <h1>D2 Seal Tracker</h1>
-        <p>Missing configuration: {config.missing.join(', ')}. Copy .env.example to .env.local and fill it in.</p>
+        <p>Configuration needs fixing (see .env.example, then restart the dev server):</p>
+        <ul>
+          {config.problems.map((p) => (
+            <li key={p}>{p}</li>
+          ))}
+        </ul>
       </main>
     );
   }
