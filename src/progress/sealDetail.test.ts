@@ -159,15 +159,17 @@ describe('buildSealDetail', () => {
     expect(t.breakdown).toMatchObject({ kind: 'counter', counter: { progress: 0, completionValue: 7 } });
   });
 
-  it('marks an Invisible Triumph as not currently available', () => {
+  it('leaves out Invisible Triumphs, from the list and from the fallback count', () => {
     // Live state for a past season's Triumph: Invisible | ObjectiveNotCompleted (20).
     const detail = buildSealDetail(
-      input({ [MASTERFUL_SABOTEUR]: { state: RecordState.Invisible | incomplete }, [TRAINING_COMPLETE]: { state: incomplete } }),
+      input({ [MASTERFUL_SABOTEUR]: { state: RecordState.Invisible | incomplete }, [TRAINING_COMPLETE]: { state: complete } }),
       BEYOND_LIGHT,
-    );
+    )!;
 
-    expect(triumph(detail, MASTERFUL_SABOTEUR).unavailable).toBe(true);
-    expect(triumph(detail, TRAINING_COMPLETE).unavailable).toBe(false);
+    expect(detail.triumphs.map((t) => t.hash)).not.toContain(MASTERFUL_SABOTEUR);
+    expect(detail.triumphs).toHaveLength(10);
+    expect(detail.seal.triumphsNeeded).toBe(10);
+    expect(detail.seal.completedTriumphs).toBe(1);
   });
 
   describe('Secret Triumphs', () => {

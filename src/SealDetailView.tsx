@@ -52,16 +52,11 @@ export function SealDetailView({ detail, hideCompleted }: { detail: SealDetail |
 
 function Triumph({ triumph }: { triumph: TriumphView }) {
   return (
-    <li className="triumph" data-complete={triumph.complete} data-unavailable={triumph.unavailable}>
+    <li className="triumph" data-complete={triumph.complete}>
       {triumph.icon && <img src={BUNGIE_ORIGIN + triumph.icon} alt="" width={48} height={48} />}
       <div className="triumph-body">
         <h3>
           {triumph.name} {triumph.complete && <span className="done-label">Complete</span>}
-          {triumph.unavailable && (
-            <span className="unavailable-label" title="Hidden in-game, usually a past season's or event's Triumph. It doesn't count toward the Title.">
-              Not currently available
-            </span>
-          )}
           {triumph.secret && (
             <span className="secret-label" title="Hidden in-game until discovered">
               Secret

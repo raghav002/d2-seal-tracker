@@ -333,15 +333,10 @@ a.seal-card:hover {
   opacity: 0.75;
 }
 
-.triumph[data-unavailable='true'] {
-  opacity: 0.45;
-}
-
 /* Tags next to a Triumph's name. */
 .done-label,
 .secret-label,
-.character-label,
-.unavailable-label {
+.character-label {
   padding: 1px 7px;
   font-size: 0.68rem;
   font-weight: 600;
@@ -363,10 +358,6 @@ a.seal-card:hover {
 
 .character-label {
   color: var(--accent);
-}
-
-.unavailable-label {
-  color: var(--text-muted);
 }
 
 /* Objectives and counters. */
