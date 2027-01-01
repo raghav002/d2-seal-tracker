@@ -17,7 +17,11 @@ export interface SealProgressInput {
   profileRecords: RecordComponentMap | undefined;
   /** Per-character record states, keyed by character id. */
   characterRecords: Record<string, { records: RecordComponentMap }> | undefined;
+  /** Each character's class (0 Titan, 1 Hunter, 2 Warlock), keyed by character id. */
+  characters?: Record<string, { classType: number }>;
 }
+
+const CLASS_NAMES = ['Titan', 'Hunter', 'Warlock'];
 
 export interface SealSummary {
   hash: number;
@@ -105,6 +109,8 @@ export interface TriumphView {
   icon: string | undefined;
   complete: boolean;
   breakdown: TriumphBreakdown;
+  /** For per-character Triumphs: the character whose progress is shown (the one furthest along). */
+  character?: { characterId: string; className: string };
 }
 
 export interface SealDetail {
@@ -129,8 +135,9 @@ export function buildSealDetail(input: SealDetailInput, sealHash: number): SealD
 }
 
 function buildTriumph(def: RecordDefinition, input: SealDetailInput): TriumphView {
-  const component = pickRecordComponent(def.hash, input);
+  const { component, characterId } = pickRecordComponent(def.hash, input);
   const complete = isComplete(component);
+  const classType = characterId ? input.characters?.[characterId]?.classType : undefined;
   return {
     hash: def.hash,
     name: def.displayProperties.name,
@@ -138,6 +145,9 @@ function buildTriumph(def: RecordDefinition, input: SealDetailInput): TriumphVie
     icon: def.displayProperties.hasIcon ? def.displayProperties.icon : undefined,
     complete,
     breakdown: buildBreakdown(def, component, complete, input.objectives),
+    ...(characterId && {
+      character: { characterId, className: (classType !== undefined && CLASS_NAMES[classType]) || 'Character' },
+    }),
   };
 }
 
@@ -181,16 +191,35 @@ function buildBreakdown(
 }
 
 /**
- * The record state to show for a Triumph: the profile-wide one, or for per-character
- * Triumphs a character that has completed it (else the first character that has it).
+ * The record state to show for a Triumph: the profile-wide one, or for per-character Triumphs
+ * the single character furthest along (a completed one first). Characters aren't merged:
+ * the Title needs one character to finish, so progress split across characters doesn't count.
  */
-function pickRecordComponent(recordHash: number, input: SealProgressInput): RecordComponent | undefined {
+function pickRecordComponent(
+  recordHash: number,
+  input: SealProgressInput,
+): { component: RecordComponent | undefined; characterId?: string } {
   const profile = input.profileRecords?.[recordHash];
-  if (profile) return profile;
-  const onCharacters = Object.values(input.characterRecords ?? {})
-    .map((c) => c.records[recordHash])
-    .filter((r) => r !== undefined);
-  return onCharacters.find(isComplete) ?? onCharacters[0];
+  if (profile) return { component: profile };
+  let best: { component: RecordComponent; characterId: string; score: number } | undefined;
+  for (const [characterId, { records }] of Object.entries(input.characterRecords ?? {})) {
+    const component = records[recordHash];
+    if (!component) continue;
+    const score = isComplete(component) ? Infinity : progressScore(component);
+    // Strictly greater keeps the first character on ties.
+    if (!best || score > best.score) best = { component, characterId, score };
+  }
+  return best ? { component: best.component, characterId: best.characterId } : { component: undefined };
+}
+
+/** 0–1: how far through a Triumph a record state is, for comparing characters. */
+function progressScore(component: RecordComponent): number {
+  const stages = component.intervalObjectives ?? [];
+  const objectives = stages.length > 0 ? [stages[stages.length - 1]] : (component.objectives ?? []);
+  if (objectives.length === 0) return 0;
+  const share = (o: ObjectiveProgress) =>
+    o.completionValue > 0 ? Math.min(o.progress ?? 0, o.completionValue) / o.completionValue : Number(o.complete);
+  return objectives.reduce((sum, o) => sum + share(o), 0) / objectives.length;
 }
 
 function isComplete(component: RecordComponent | undefined): boolean {
@@ -204,5 +233,5 @@ function isComplete(component: RecordComponent | undefined): boolean {
 
 /** A Triumph is complete once its objectives are done, at profile level or on any character. */
 function isTriumphComplete(recordHash: number, input: SealProgressInput): boolean {
-  return isComplete(pickRecordComponent(recordHash, input));
+  return isComplete(pickRecordComponent(recordHash, input).component);
 }

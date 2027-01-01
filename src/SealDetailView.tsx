@@ -41,6 +41,11 @@ function Triumph({ triumph }: { triumph: TriumphView }) {
       <div className="triumph-body">
         <h3>
           {triumph.name} {triumph.complete && <span className="done-label">Complete</span>}
+          {triumph.character && (
+            <span className="character-label" title="Per-character Triumph: showing your character furthest along">
+              {triumph.character.className}
+            </span>
+          )}
         </h3>
         <p className="triumph-description">{triumph.description}</p>
         {triumph.breakdown.kind === 'objectives' ? (

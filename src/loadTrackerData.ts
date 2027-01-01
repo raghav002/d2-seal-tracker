@@ -55,5 +55,6 @@ async function loadProfileState(client: BungieClient, player: Player) {
   return {
     profileRecords: profile.profileRecords?.data?.records,
     characterRecords: profile.characterRecords?.data,
+    characters: profile.characters?.data,
   } satisfies Partial<SealDetailInput>;
 }
