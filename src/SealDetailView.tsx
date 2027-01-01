@@ -6,6 +6,7 @@ import type {
   TriumphBreakdown,
   TriumphView,
 } from './progress/sealProgress';
+import { Checklist } from './ChecklistsView';
 import { percent } from './SealGrid';
 import { gridHref } from './useHashRoute';
 
@@ -92,6 +93,8 @@ function Breakdown({ breakdown, triumphComplete }: { breakdown: TriumphBreakdown
       return <Progress objective={breakdown.counter} showLabel />;
     case 'collectibles':
       return <CollectibleSet set={breakdown} triumphComplete={triumphComplete} />;
+    case 'checklist':
+      return <Checklist checklist={breakdown.checklist} compact />;
   }
 }
 

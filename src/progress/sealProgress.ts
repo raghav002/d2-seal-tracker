@@ -1,4 +1,7 @@
+import { buildChecklist, className, type ChecklistView } from './checklists';
 import {
+  type ChecklistStateMap,
+  type ChecklistTable,
   CollectibleState,
   type CollectibleComponentMap,
   type CollectibleTable,
@@ -28,9 +31,13 @@ export interface SealProgressInput {
   profileCollectibles?: CollectibleComponentMap;
   /** Per-character Collectible states (e.g. armour), keyed by character id. */
   characterCollectibles?: Record<string, { collectibles: CollectibleComponentMap }>;
+  /** Counter-only Triumph hash -> the checklist that itemises it (the committed mapping). */
+  checklistTriumphs?: Record<string, number>;
+  /** Profile-wide checklist state. */
+  profileChecklists?: ChecklistStateMap;
+  /** Per-character checklist state, keyed by character id. */
+  characterChecklists?: Record<string, ChecklistStateMap>;
 }
-
-const CLASS_NAMES = ['Titan', 'Hunter', 'Warlock'];
 
 export interface SealSummary {
   hash: number;
@@ -112,7 +119,7 @@ function sealCompletion(
   };
 }
 
-type ProgressData = 'profile Triumph records' | 'character Triumph records' | 'Collectibles';
+type ProgressData = 'profile Triumph records' | 'character Triumph records' | 'Collectibles' | 'checklists';
 
 export type ProgressAvailability = { available: true } | { available: false; missing: ProgressData[] };
 
@@ -129,6 +136,10 @@ export function checkProgressAvailability(input: SealProgressInput): ProgressAva
   if (Object.keys(input.collectorBadges ?? {}).length > 0 && input.profileCollectibles === undefined) {
     missing.push('Collectibles');
   }
+  // Likewise checklists, when some Triumph is itemised by one.
+  if (Object.keys(input.checklistTriumphs ?? {}).length > 0 && input.profileChecklists === undefined) {
+    missing.push('checklists');
+  }
   return missing.length ? { available: false, missing } : { available: true };
 }
 
@@ -137,6 +148,8 @@ export interface SealDetailInput extends SealProgressInput {
   objectives: ObjectiveTable;
   /** Needed for Collector Triumphs; without it they fall back to their counter. */
   collectibles?: CollectibleTable;
+  /** Needed for checklist-itemised Triumphs; without it they fall back to their counter. */
+  checklists?: ChecklistTable;
 }
 
 export interface CollectibleView {
@@ -173,7 +186,9 @@ export type TriumphBreakdown =
       acquired: number;
       total: number;
       collectibles: CollectibleView[];
-    };
+    }
+  /** A counter-only Triumph itemised by a Bungie checklist, e.g. Jade Rabbits for "Rice Cakes shared". */
+  | { kind: 'checklist'; checklist: ChecklistView };
 
 export interface TriumphView {
   hash: number;
@@ -228,10 +243,11 @@ function buildTriumph(def: RecordDefinition, input: SealDetailInput): TriumphVie
     icon: def.displayProperties.hasIcon ? def.displayProperties.icon : undefined,
     complete,
     secret: component !== undefined && (component.state & RecordState.Obscured) !== 0,
-    breakdown: buildCollectorBreakdown(def.hash, input) ?? buildBreakdown(def, component, complete, input.objectives),
-    ...(characterId && {
-      character: { characterId, className: (classType !== undefined && CLASS_NAMES[classType]) || 'Character' },
-    }),
+    breakdown:
+      buildCollectorBreakdown(def.hash, input) ??
+      buildChecklistBreakdown(def.hash, input) ??
+      buildBreakdown(def, component, complete, input.objectives),
+    ...(characterId && { character: { characterId, className: className(classType) } }),
   };
 }
 
@@ -305,6 +321,13 @@ function rewardIndex(records: RecordTable): Map<number, RecordDefinition[]> {
     rewardIndexes.set(records, index);
   }
   return index;
+}
+
+/** For a Triumph in the checklist mapping: that checklist's entries, found or not. */
+function buildChecklistBreakdown(recordHash: number, input: SealDetailInput): TriumphBreakdown | undefined {
+  const def = input.checklists?.[input.checklistTriumphs?.[recordHash] ?? -1];
+  const checklist = def && buildChecklist(def, input);
+  return checklist && { kind: 'checklist', checklist };
 }
 
 /** Acquired at profile level or on any character (per-character Collectibles, e.g. armour). */

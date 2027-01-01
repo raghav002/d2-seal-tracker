@@ -5,7 +5,9 @@ import { loadTrackerData, refreshProfile, type TrackerData } from './loadTracker
 import { buildSealDetail, buildSealGrid, checkProgressAvailability } from './progress/sealProgress';
 import { SealDetailView } from './SealDetailView';
 import { SealGrid } from './SealGrid';
-import { useHashRoute } from './useHashRoute';
+import { ChecklistsView } from './ChecklistsView';
+import { buildChecklists } from './progress/checklists';
+import { collectiblesHref, gridHref, useHashRoute } from './useHashRoute';
 import { useHideCompleted } from './useHideCompleted';
 
 interface LoadState {
@@ -51,6 +53,7 @@ export function App() {
   const data = state.data;
   const availability = useMemo(() => (data ? checkProgressAvailability(data.progressInput) : undefined), [data]);
   const seals = useMemo(() => (data ? buildSealGrid(data.progressInput) : []), [data]);
+  const checklists = useMemo(() => (data ? buildChecklists(data.progressInput) : []), [data]);
   const detail = useMemo(
     () => (data && route.page === 'seal' ? buildSealDetail(data.progressInput, route.sealHash) : undefined),
     [data, route],
@@ -121,13 +124,21 @@ export function App() {
         </div>
       )}
 
-      {data &&
-        availability?.available &&
-        (route.page === 'grid' ? (
-          <SealGrid seals={seals} hideCompleted={hideCompleted} />
-        ) : (
-          <SealDetailView detail={detail} hideCompleted={hideCompleted} />
-        ))}
+      {data && availability?.available && (
+        <>
+          <nav className="tabs" aria-label="Pages">
+            <a href={gridHref} aria-current={route.page !== 'collectibles' ? 'page' : undefined}>
+              Seals
+            </a>
+            <a href={collectiblesHref} aria-current={route.page === 'collectibles' ? 'page' : undefined}>
+              Collectibles
+            </a>
+          </nav>
+          {route.page === 'grid' && <SealGrid seals={seals} hideCompleted={hideCompleted} />}
+          {route.page === 'seal' && <SealDetailView detail={detail} hideCompleted={hideCompleted} />}
+          {route.page === 'collectibles' && <ChecklistsView checklists={checklists} hideCompleted={hideCompleted} />}
+        </>
+      )}
     </main>
   );
 }

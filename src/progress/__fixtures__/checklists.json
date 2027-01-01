@@ -1,0 +1,214 @@
+{
+  "817948795": {
+    "displayProperties": {
+      "description": "Penguin toys given to the children of Eventide, courtesy of Mr. Clovis Bray.",
+      "name": "Penguin Souvenirs",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "viewActionString": "View Penguin Souvenirs",
+    "scope": 0,
+    "entries": [
+      {
+        "hash": 1629596387,
+        "displayProperties": {
+          "description": "",
+          "name": "Penguin Souvenir #1",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 0
+      },
+      {
+        "hash": 271815222,
+        "displayProperties": {
+          "description": "",
+          "name": "Penguin Souvenir #2",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 0
+      },
+      {
+        "hash": 3880966469,
+        "displayProperties": {
+          "description": "",
+          "name": "Penguin Souvenir #3",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 0
+      },
+      {
+        "hash": 3420140384,
+        "displayProperties": {
+          "description": "",
+          "name": "Penguin Souvenir #4",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 0
+      },
+      {
+        "hash": 3890313479,
+        "displayProperties": {
+          "description": "",
+          "name": "Penguin Souvenir #5",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 0
+      },
+      {
+        "hash": 290570570,
+        "displayProperties": {
+          "description": "",
+          "name": "Penguin Souvenir #6",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 0
+      },
+      {
+        "hash": 3254863625,
+        "displayProperties": {
+          "description": "",
+          "name": "Penguin Souvenir #7",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 0
+      },
+      {
+        "hash": 1313979588,
+        "displayProperties": {
+          "description": "",
+          "name": "Penguin Souvenir #8",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 0
+      },
+      {
+        "hash": 1610085355,
+        "displayProperties": {
+          "description": "",
+          "name": "Penguin Souvenir #9",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 0
+      }
+    ],
+    "hash": 817948795,
+    "index": 7,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1912364094": {
+    "displayProperties": {
+      "description": "Be vewy vewy qwiet when hunting wabbits on the Moon.",
+      "name": "Jade Rabbits",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "viewActionString": "View Jade Rabbits",
+    "scope": 1,
+    "entries": [
+      {
+        "hash": 4062796495,
+        "displayProperties": {
+          "description": "",
+          "name": "Rabbit #1",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 1
+      },
+      {
+        "hash": 269847098,
+        "displayProperties": {
+          "description": "",
+          "name": "Rabbit #2",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 1
+      },
+      {
+        "hash": 957600697,
+        "displayProperties": {
+          "description": "",
+          "name": "Rabbit #3",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 1
+      },
+      {
+        "hash": 2293092716,
+        "displayProperties": {
+          "description": "",
+          "name": "Rabbit #4",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 1
+      },
+      {
+        "hash": 2779900411,
+        "displayProperties": {
+          "description": "",
+          "name": "Rabbit #5",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 1
+      },
+      {
+        "hash": 3728157446,
+        "displayProperties": {
+          "description": "",
+          "name": "Rabbit #6",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 1
+      },
+      {
+        "hash": 3977481189,
+        "displayProperties": {
+          "description": "",
+          "name": "Rabbit #7",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 1
+      },
+      {
+        "hash": 1568227000,
+        "displayProperties": {
+          "description": "",
+          "name": "Rabbit #8",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 1
+      },
+      {
+        "hash": 2115406343,
+        "displayProperties": {
+          "description": "",
+          "name": "Rabbit #9",
+          "iconHash": 0,
+          "hasIcon": false
+        },
+        "scope": 1
+      }
+    ],
+    "hash": 1912364094,
+    "index": 5,
+    "redacted": false,
+    "blacklisted": false
+  }
+}
