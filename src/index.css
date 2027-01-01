@@ -138,3 +138,12 @@ a.seal-card {
 .error p {
   margin: 4px 0 0;
 }
+
+.character-label {
+  margin-left: 6px;
+  padding: 0 6px;
+  border: 1px solid currentColor;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: normal;
+}

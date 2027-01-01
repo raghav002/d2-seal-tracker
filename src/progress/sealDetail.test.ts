@@ -159,32 +159,77 @@ describe('buildSealDetail', () => {
     expect(t.breakdown).toMatchObject({ kind: 'counter', counter: { progress: 0, completionValue: 7 } });
   });
 
-  it('reads per-character Triumphs from character records', () => {
-    const objectivesDone = (done: boolean) =>
-      [2181119074, 2181119075, 2181119072, 2181119073, 2181119078, 2181119079, 2181119076, 2181119077].map((h) => ({
+  describe('per-character Triumphs', () => {
+    const AUGMENTS = [2181119074, 2181119075, 2181119072, 2181119073, 2181119078, 2181119079, 2181119076, 2181119077];
+    /** Augmented Obsession state with the augments at these indexes done. */
+    const augmentsDone = (...done: number[]) => ({
+      state: done.length === AUGMENTS.length ? complete : incomplete,
+      objectives: AUGMENTS.map((h, i) => ({
         objectiveHash: h,
-        progress: done ? 1 : 0,
+        progress: done.includes(i) ? 1 : 0,
         completionValue: 1,
-        complete: done,
-      }));
-    const detail = buildSealDetail(
-      input(
-        {},
+        complete: done.includes(i),
+      })),
+    });
+    const characters = { hunterId: { classType: 1 }, titanId: { classType: 0 }, warlockId: { classType: 2 } };
+    const detailWith = (perCharacter: Record<string, ReturnType<typeof augmentsDone>>) =>
+      buildSealDetail(
         {
-          warlock: { records: { [AUGMENTED_OBSESSION]: { state: complete, objectives: objectivesDone(true) } } },
+          ...input(
+            {},
+            Object.fromEntries(
+              Object.entries(perCharacter).map(([id, state]) => [id, { records: { [AUGMENTED_OBSESSION]: state } }]),
+            ),
+          ),
+          characters,
         },
-      ),
-      BEYOND_LIGHT,
-    );
+        BEYOND_LIGHT,
+      );
+    const doneLabels = (t: TriumphView) =>
+      t.breakdown.kind === 'objectives' ? t.breakdown.objectives.filter((o) => o.complete).map((o) => o.label) : [];
 
-    const t = triumph(detail, AUGMENTED_OBSESSION);
-    expect(t.complete).toBe(true);
-    expect(t.breakdown.kind).toBe('objectives');
-    if (t.breakdown.kind === 'objectives') {
-      expect(t.breakdown.objectives).toHaveLength(8);
-      expect(t.breakdown.objectives[0].label).toBe('Augment: Bray Exoscience');
-      expect(t.breakdown.objectives.every((o) => o.complete)).toBe(true);
-    }
+    it('shows the single character furthest along, labelled with their class', () => {
+      // Different characters are ahead on different augments; the Titan has the most.
+      const t = triumph(
+        detailWith({
+          hunterId: augmentsDone(0, 1, 2),
+          titanId: augmentsDone(3, 4, 5, 6, 7),
+          warlockId: augmentsDone(0),
+        }),
+        AUGMENTED_OBSESSION,
+      );
+
+      expect(t.complete).toBe(false);
+      expect(t.character).toEqual({ characterId: 'titanId', className: 'Titan' });
+      // Only the Titan's augments (positions 3–7): progress isn't merged across characters.
+      const donePositions =
+        t.breakdown.kind === 'objectives'
+          ? t.breakdown.objectives.flatMap((o, i) => (o.complete ? [i] : []))
+          : [];
+      expect(donePositions).toEqual([3, 4, 5, 6, 7]);
+      expect(doneLabels(t)).toHaveLength(5);
+    });
+
+    it('counts the Triumph complete, and shows that character, when any one character has finished it', () => {
+      const detail = detailWith({ hunterId: augmentsDone(0, 1, 2, 3, 4, 5, 6), warlockId: augmentsDone(0, 1, 2, 3, 4, 5, 6, 7) });
+      const t = triumph(detail, AUGMENTED_OBSESSION);
+
+      expect(t.complete).toBe(true);
+      expect(t.character).toEqual({ characterId: 'warlockId', className: 'Warlock' });
+      expect(detail!.seal.completedTriumphs).toBe(1);
+    });
+
+    it('keeps the first character on a tie', () => {
+      const t = triumph(detailWith({ hunterId: augmentsDone(0, 1), titanId: augmentsDone(6, 7) }), AUGMENTED_OBSESSION);
+
+      expect(t.character?.className).toBe('Hunter');
+    });
+
+    it('has no character label for profile-wide Triumphs', () => {
+      const t = triumph(buildSealDetail(input({ [MASTERFUL_SABOTEUR]: { state: incomplete } }), BEYOND_LIGHT), MASTERFUL_SABOTEUR);
+
+      expect(t.character).toBeUndefined();
+    });
   });
 
   it('lists incomplete Triumphs before completed ones, otherwise in Bungie order', () => {
