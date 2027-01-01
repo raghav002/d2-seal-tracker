@@ -1,0 +1,37 @@
+/* Plain, functional layout. The Destiny-styled theme comes in its own ticket. */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+main {
+  padding: 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.seal-grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.seal-card {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 12px;
+  text-align: center;
+}
+
+.seal-card h2 {
+  font-size: 1rem;
+  margin: 8px 0 4px;
+}
+
+.seal-card p {
+  margin: 0;
+}
