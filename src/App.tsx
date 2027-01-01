@@ -6,7 +6,8 @@ import { buildSealDetail, buildSealGrid, checkProgressAvailability } from './pro
 import { SealDetailView } from './SealDetailView';
 import { SealGrid } from './SealGrid';
 import { ChecklistsView } from './ChecklistsView';
-import { buildChecklists } from './progress/checklists';
+import { buildChecklistGroups } from './progress/checklists';
+import checklistDestinationMap from './progress/checklistDestinations.json';
 import { collectiblesHref, gridHref, useHashRoute } from './useHashRoute';
 import { useHideCompleted } from './useHideCompleted';
 
@@ -53,7 +54,10 @@ export function App() {
   const data = state.data;
   const availability = useMemo(() => (data ? checkProgressAvailability(data.progressInput) : undefined), [data]);
   const seals = useMemo(() => (data ? buildSealGrid(data.progressInput) : []), [data]);
-  const checklists = useMemo(() => (data ? buildChecklists(data.progressInput) : []), [data]);
+  const checklistGroups = useMemo(
+    () => (data ? buildChecklistGroups(data.progressInput, checklistDestinationMap.entries) : []),
+    [data],
+  );
   const detail = useMemo(
     () => (data && route.page === 'seal' ? buildSealDetail(data.progressInput, route.sealHash) : undefined),
     [data, route],
@@ -136,7 +140,7 @@ export function App() {
           </nav>
           {route.page === 'grid' && <SealGrid seals={seals} hideCompleted={hideCompleted} />}
           {route.page === 'seal' && <SealDetailView detail={detail} hideCompleted={hideCompleted} />}
-          {route.page === 'collectibles' && <ChecklistsView checklists={checklists} hideCompleted={hideCompleted} />}
+          {route.page === 'collectibles' && <ChecklistsView groups={checklistGroups} hideCompleted={hideCompleted} />}
         </>
       )}
     </main>

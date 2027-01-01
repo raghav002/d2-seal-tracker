@@ -618,3 +618,73 @@ a.seal-card:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* Destination sections on the Collectibles page. */
+.destination {
+  margin-bottom: 12px;
+}
+
+.destination > summary {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 6px 12px;
+  padding: 12px 14px;
+  cursor: pointer;
+  list-style: none;
+  background: var(--panel);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+}
+
+.destination > summary::-webkit-details-marker {
+  display: none;
+}
+
+.destination > summary h2 {
+  margin: 0;
+  font-size: 1rem;
+  letter-spacing: 0.12em;
+}
+
+.destination > summary h2::before {
+  content: '▸ ';
+  color: var(--text-muted);
+}
+
+.destination[open] > summary h2::before {
+  content: '▾ ';
+}
+
+.destination-count {
+  font-weight: 700;
+}
+
+.destination > summary .card-bar {
+  grid-column: 1 / -1;
+  display: block;
+}
+
+.destination[data-complete='true'] > summary {
+  border-color: var(--gold);
+}
+
+.destination[data-complete='true'] .destination-count {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+}
+
+.destination[data-complete='true'] > summary .card-bar span {
+  background: var(--gold);
+}
+
+.destination > .checklist-list {
+  margin-top: 8px;
+}
+
+.checklist-head h3 {
+  margin: 0;
+  font-size: 0.9rem;
+}
