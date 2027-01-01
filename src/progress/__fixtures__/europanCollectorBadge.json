@@ -1,0 +1,1557 @@
+{
+  "presentationNodes": {
+    "1369220652": {
+      "displayProperties": {
+        "description": "",
+        "name": "Titan",
+        "icon": "/common/destiny2_content/icons/46a19ddd00d0f6ca822230943103b54a.png",
+        "iconHash": 0,
+        "iconSequences": [
+          {
+            "frames": [
+              "/common/destiny2_content/icons/46a19ddd00d0f6ca822230943103b54a.png",
+              "/common/destiny2_content/icons/5af325195d56a9ffa494cea6b0b3f3e2.png"
+            ]
+          }
+        ],
+        "hasIcon": true
+      },
+      "originalIcon": "/common/destiny2_content/icons/46a19ddd00d0f6ca822230943103b54a.png",
+      "rootViewIcon": "/common/destiny2_content/icons/46a19ddd00d0f6ca822230943103b54a.png",
+      "nodeType": 2,
+      "isSeasonal": false,
+      "scope": 0,
+      "objectiveHash": 3602051786,
+      "children": {
+        "presentationNodes": [],
+        "collectibles": [
+          {
+            "collectibleHash": 2289501267,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 3935854305,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 396432035,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 382907867,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4093353117,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 1109949704,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 3094001295,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 3376687557,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 2430541162,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 1266395278,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 37988050,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 155612418,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4268663427,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4268663426,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 539450592,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4248075100,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4248075101,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 2896107177,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 2597883134,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 2161231834,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 3789220860,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 890536429,
+            "nodeDisplayPriority": 0
+          }
+        ],
+        "records": [],
+        "metrics": [],
+        "craftables": []
+      },
+      "displayStyle": 0,
+      "screenStyle": 0,
+      "requirements": {
+        "entitlementUnavailableMessage": ""
+      },
+      "disableChildSubscreenNavigation": false,
+      "categoryScoreUnlockValueHash": 0,
+      "maxCategoryRecordScore": 0,
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        2078340986
+      ],
+      "hash": 1369220652,
+      "index": 1213,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "2078340986": {
+      "displayProperties": {
+        "description": "Trophies from Europa.",
+        "name": "Europan Collector",
+        "icon": "/common/destiny2_content/icons/b397a1aac773c1e9136a33a01c023a83.png",
+        "iconHash": 0,
+        "iconSequences": [
+          {
+            "frames": [
+              "/common/destiny2_content/icons/b397a1aac773c1e9136a33a01c023a83.png",
+              "/common/destiny2_content/icons/576e5c4125b3eee8ee33eba1f388ffcc.jpg",
+              "/common/destiny2_content/icons/1a906c6ab7f45d7dfa62097c141c83de.png"
+            ]
+          }
+        ],
+        "hasIcon": true
+      },
+      "originalIcon": "/common/destiny2_content/icons/b397a1aac773c1e9136a33a01c023a83.png",
+      "rootViewIcon": "/common/destiny2_content/icons/b397a1aac773c1e9136a33a01c023a83.png",
+      "nodeType": 1,
+      "isSeasonal": false,
+      "scope": 0,
+      "completionRecordHash": 3257285148,
+      "children": {
+        "presentationNodes": [
+          {
+            "presentationNodeHash": 1369220652,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "presentationNodeHash": 2092820752,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "presentationNodeHash": 4102170061,
+            "nodeDisplayPriority": 0
+          }
+        ],
+        "collectibles": [],
+        "records": [],
+        "metrics": [],
+        "craftables": []
+      },
+      "displayStyle": 1,
+      "screenStyle": 2,
+      "requirements": {
+        "entitlementUnavailableMessage": ""
+      },
+      "disableChildSubscreenNavigation": false,
+      "categoryScoreUnlockValueHash": 0,
+      "maxCategoryRecordScore": 0,
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        498211331
+      ],
+      "hash": 2078340986,
+      "index": 1212,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "2092820752": {
+      "displayProperties": {
+        "description": "",
+        "name": "Hunter",
+        "icon": "/common/destiny2_content/icons/05e32a388d9a65a0ef59b2193eee2db4.png",
+        "iconHash": 0,
+        "iconSequences": [
+          {
+            "frames": [
+              "/common/destiny2_content/icons/05e32a388d9a65a0ef59b2193eee2db4.png",
+              "/common/destiny2_content/icons/36f86c75a965ab2a75b206c203ab52ac.png"
+            ]
+          }
+        ],
+        "hasIcon": true
+      },
+      "originalIcon": "/common/destiny2_content/icons/05e32a388d9a65a0ef59b2193eee2db4.png",
+      "rootViewIcon": "/common/destiny2_content/icons/05e32a388d9a65a0ef59b2193eee2db4.png",
+      "nodeType": 2,
+      "isSeasonal": false,
+      "scope": 0,
+      "objectiveHash": 3190633726,
+      "children": {
+        "presentationNodes": [],
+        "collectibles": [
+          {
+            "collectibleHash": 2289501267,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 3935854305,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 396432035,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 382907867,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4093353117,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 1109949704,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 3094001295,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 3376687557,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 2430541162,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 1266395278,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 37988050,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 155612418,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4268663427,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4268663426,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 539450592,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4248075100,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4248075101,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 3859356069,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 3999379458,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4087999790,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 1815021888,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 1053282265,
+            "nodeDisplayPriority": 0
+          }
+        ],
+        "records": [],
+        "metrics": [],
+        "craftables": []
+      },
+      "displayStyle": 0,
+      "screenStyle": 0,
+      "requirements": {
+        "entitlementUnavailableMessage": ""
+      },
+      "disableChildSubscreenNavigation": false,
+      "categoryScoreUnlockValueHash": 0,
+      "maxCategoryRecordScore": 0,
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        2078340986
+      ],
+      "hash": 2092820752,
+      "index": 1214,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "4102170061": {
+      "displayProperties": {
+        "description": "",
+        "name": "Warlock",
+        "icon": "/common/destiny2_content/icons/e4006d9a8fe167bd7e83193d7601c89a.png",
+        "iconHash": 0,
+        "iconSequences": [
+          {
+            "frames": [
+              "/common/destiny2_content/icons/e4006d9a8fe167bd7e83193d7601c89a.png",
+              "/common/destiny2_content/icons/e98bb6cb42a84d4212709b9e8c66d91c.png"
+            ]
+          }
+        ],
+        "hasIcon": true
+      },
+      "originalIcon": "/common/destiny2_content/icons/e4006d9a8fe167bd7e83193d7601c89a.png",
+      "rootViewIcon": "/common/destiny2_content/icons/e4006d9a8fe167bd7e83193d7601c89a.png",
+      "nodeType": 2,
+      "isSeasonal": false,
+      "scope": 0,
+      "objectiveHash": 780552927,
+      "children": {
+        "presentationNodes": [],
+        "collectibles": [
+          {
+            "collectibleHash": 2289501267,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 3935854305,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 396432035,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 382907867,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4093353117,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 1109949704,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 3094001295,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 3376687557,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 2430541162,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 1266395278,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 37988050,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 155612418,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4268663427,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4268663426,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 539450592,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4248075100,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 4248075101,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 2428588096,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 2319618155,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 1427090333,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 3964609617,
+            "nodeDisplayPriority": 0
+          },
+          {
+            "collectibleHash": 2967507602,
+            "nodeDisplayPriority": 0
+          }
+        ],
+        "records": [],
+        "metrics": [],
+        "craftables": []
+      },
+      "displayStyle": 0,
+      "screenStyle": 0,
+      "requirements": {
+        "entitlementUnavailableMessage": ""
+      },
+      "disableChildSubscreenNavigation": false,
+      "categoryScoreUnlockValueHash": 0,
+      "maxCategoryRecordScore": 0,
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        2078340986
+      ],
+      "hash": 4102170061,
+      "index": 1215,
+      "redacted": false,
+      "blacklisted": false
+    }
+  },
+  "collectibles": {
+    "37988050": {
+      "displayProperties": {
+        "description": "",
+        "name": "Biting Winds",
+        "icon": "/common/destiny2_content/icons/db5f16273b1d5400230d3341fc07ba62.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Fallen Empire Campaign",
+      "sourceHash": 286427063,
+      "itemHash": 1621657423,
+      "acquisitionInfo": {
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        2976016363
+      ],
+      "hash": 37988050,
+      "index": 10994,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "155612418": {
+      "displayProperties": {
+        "description": "",
+        "name": "Last Flight Home",
+        "icon": "/common/destiny2_content/icons/8b385e83c21b75c77d00c399d472dd1d.jpg",
+        "iconHash": 0,
+        "highResIcon": "/common/destiny2_content/icons/586d9330a7354b4ffba331060fc5b85e.jpg",
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Europan Tour",
+      "sourceHash": 3125456997,
+      "itemHash": 3376331270,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 1228020973,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        2079005401
+      ],
+      "hash": 155612418,
+      "index": 9532,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "382907867": {
+      "displayProperties": {
+        "description": "",
+        "name": "Subzero Salvo",
+        "icon": "/common/destiny2_content/icons/056ea0182c271c057a4f8378cb7ef1c0.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 42351395,
+      "acquisitionInfo": {
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        3106206619
+      ],
+      "hash": 382907867,
+      "index": 11934,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "396432035": {
+      "displayProperties": {
+        "description": "",
+        "name": "Cloudstrike",
+        "icon": "/common/destiny2_content/icons/04c72599f80fe54cdf1b41260bdfa7a9.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Higher Difficulty Empire Hunts",
+      "sourceHash": 3965815470,
+      "itemHash": 2603483885,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 1920773870,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        3919988882
+      ],
+      "hash": 396432035,
+      "index": 5399,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "539450592": {
+      "displayProperties": {
+        "description": "Equip this shader to change the color of your gear.",
+        "name": "Gilded Smoke",
+        "icon": "/common/destiny2_content/icons/b6e49e8c446f5d1787d7848838ec997f.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Fallen Empire Campaign",
+      "sourceHash": 286427063,
+      "itemHash": 1948818058,
+      "acquisitionInfo": {
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        2911157486
+      ],
+      "hash": 539450592,
+      "index": 9058,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "890536429": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Mark",
+        "icon": "/common/destiny2_content/icons/49d29e875161866c08d9cfa026a96a61.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 2946767412,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        2979541627,
+        1369220652
+      ],
+      "hash": 890536429,
+      "index": 2595,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "1053282265": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Cloak",
+        "icon": "/common/destiny2_content/icons/cc709ab11008a56982538adc9fc84932.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 2371224642,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        226719143,
+        2092820752
+      ],
+      "hash": 1053282265,
+      "index": 939,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "1109949704": {
+      "displayProperties": {
+        "description": "",
+        "name": "Arctic Haze",
+        "icon": "/common/destiny2_content/icons/845fd9c85688344f4010b0943381221a.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 20935540,
+      "acquisitionInfo": {
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        2766676737
+      ],
+      "hash": 1109949704,
+      "index": 10938,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "1266395278": {
+      "displayProperties": {
+        "description": "",
+        "name": "Coriolis Force",
+        "icon": "/common/destiny2_content/icons/db50c0660572c6d1ea7c7eea51b9bb20.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Fallen Empire Campaign",
+      "sourceHash": 286427063,
+      "itemHash": 3512349612,
+      "acquisitionInfo": {
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        2122496537
+      ],
+      "hash": 1266395278,
+      "index": 10381,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "1427090333": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Robes",
+        "icon": "/common/destiny2_content/icons/b499cf0d96b115e18ee9904060c36268.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 333761922,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1469373076,
+        4102170061
+      ],
+      "hash": 1427090333,
+      "index": 4247,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "1815021888": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Strides",
+        "icon": "/common/destiny2_content/icons/03869cd42dea5229d2e618e0b107cdfc.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 1147686167,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        226719143,
+        2092820752
+      ],
+      "hash": 1815021888,
+      "index": 938,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "2161231834": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Plate",
+        "icon": "/common/destiny2_content/icons/931207e8115707af0f57b9f58a062751.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 1208040825,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        2979541627,
+        1369220652
+      ],
+      "hash": 2161231834,
+      "index": 2593,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "2289501267": {
+      "displayProperties": {
+        "description": "",
+        "name": "Salvation's Grip",
+        "icon": "/common/destiny2_content/icons/3b795e9b06dde833666762f9ec7d49d7.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: \"The Stasis Prototype\" Quest",
+      "sourceHash": 1492981395,
+      "itemHash": 370712896,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 1920773870,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        1139971093
+      ],
+      "hash": 2289501267,
+      "index": 5456,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "2319618155": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Gloves",
+        "icon": "/common/destiny2_content/icons/55d69812a8481aa9aed988638ba72906.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 3789403502,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1469373076,
+        4102170061
+      ],
+      "hash": 2319618155,
+      "index": 4246,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "2428588096": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Hood",
+        "icon": "/common/destiny2_content/icons/f7ab06c41a3c6d029aba9269fecc8c26.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 1547733991,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1469373076,
+        4102170061
+      ],
+      "hash": 2428588096,
+      "index": 4245,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "2430541162": {
+      "displayProperties": {
+        "description": "",
+        "name": "Thermal Erosion",
+        "icon": "/common/destiny2_content/icons/7c5cd11c51806614e593bb3be663530b.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Fallen Empire Campaign",
+      "sourceHash": 286427063,
+      "itemHash": 1766088024,
+      "acquisitionInfo": {
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        3935277741
+      ],
+      "hash": 2430541162,
+      "index": 11849,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "2597883134": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Gauntlets",
+        "icon": "/common/destiny2_content/icons/5d2b2731cc02956a3736d95d64c4f226.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 1928831167,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        2979541627,
+        1369220652
+      ],
+      "hash": 2597883134,
+      "index": 2592,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "2896107177": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Helm",
+        "icon": "/common/destiny2_content/icons/cd2eeeef9295cda1cb41ce670d5bc0cc.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 903627726,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        2979541627,
+        1369220652
+      ],
+      "hash": 2896107177,
+      "index": 2591,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "2967507602": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Bond",
+        "icon": "/common/destiny2_content/icons/6b644c7fe11b4efcdd9a4b3c5289d7f8.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 3852725203,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1469373076,
+        4102170061
+      ],
+      "hash": 2967507602,
+      "index": 4249,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "3094001295": {
+      "displayProperties": {
+        "description": "",
+        "name": "High Albedo",
+        "icon": "/common/destiny2_content/icons/401b81e8e0a8dbb5184039bb595c53d7.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 1197486957,
+      "acquisitionInfo": {
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        3779085124
+      ],
+      "hash": 3094001295,
+      "index": 11513,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "3376687557": {
+      "displayProperties": {
+        "description": "",
+        "name": "Hailing Confusion",
+        "icon": "/common/destiny2_content/icons/b951984aa9bb9db6b24c103463a37b7f.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 2870169846,
+      "acquisitionInfo": {
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        3263747939
+      ],
+      "hash": 3376687557,
+      "index": 11236,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "3789220860": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Greaves",
+        "icon": "/common/destiny2_content/icons/99d4cdc8fa497f7417ee6747fbd4baf0.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 850081281,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        2979541627,
+        1369220652
+      ],
+      "hash": 3789220860,
+      "index": 2594,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "3859356069": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Cowl",
+        "icon": "/common/destiny2_content/icons/437e7a71f4108be0f2f6c296b78ba54f.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 2511757244,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        226719143,
+        2092820752
+      ],
+      "hash": 3859356069,
+      "index": 935,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "3935854305": {
+      "displayProperties": {
+        "description": "",
+        "name": "The Lament",
+        "icon": "/common/destiny2_content/icons/470228fa8a91312dd30d566ab9925e21.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: \"Lost Lament\" Exotic Quest",
+      "sourceHash": 2171520631,
+      "itemHash": 3487253372,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 1920773870,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        1139971093
+      ],
+      "hash": 3935854305,
+      "index": 5458,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "3964609617": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Boots",
+        "icon": "/common/destiny2_content/icons/260067a8a63fe22b6f6d472208637218.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 1577514344,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1469373076,
+        4102170061
+      ],
+      "hash": 3964609617,
+      "index": 4248,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "3999379458": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Grips",
+        "icon": "/common/destiny2_content/icons/6fa85d90477ab7f3c40b2c60c3cfcdbc.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 3866531381,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        226719143,
+        2092820752
+      ],
+      "hash": 3999379458,
+      "index": 936,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "4087999790": {
+      "displayProperties": {
+        "description": "",
+        "name": "Crystocrene Vest",
+        "icon": "/common/destiny2_content/icons/15b8ba51ce800e069c4e9b33a0b03ad7.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 1,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 4014508459,
+      "acquisitionInfo": {
+        "acquireMaterialRequirementHash": 983547049,
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 2,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        226719143,
+        2092820752
+      ],
+      "hash": 4087999790,
+      "index": 937,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "4093353117": {
+      "displayProperties": {
+        "description": "",
+        "name": "Bonechiller",
+        "icon": "/common/destiny2_content/icons/70e0ebbc7d19d4a5072a7e57b732e8b9.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 4037745684,
+      "acquisitionInfo": {
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        3058624876
+      ],
+      "hash": 4093353117,
+      "index": 10589,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "4248075100": {
+      "displayProperties": {
+        "description": "",
+        "name": "Europan Eclipse",
+        "icon": "/common/destiny2_content/icons/bbcbb4381ef3f330c8cd48f86f13f621.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 1230660642,
+      "acquisitionInfo": {
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        631010939
+      ],
+      "hash": 4248075100,
+      "index": 7809,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "4248075101": {
+      "displayProperties": {
+        "description": "",
+        "name": "Salvation's Downfall",
+        "icon": "/common/destiny2_content/icons/4f0ba599ec4cb2071b824cbe0b5a3190.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 1230660643,
+      "acquisitionInfo": {
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        631010939
+      ],
+      "hash": 4248075101,
+      "index": 7810,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "4268663426": {
+      "displayProperties": {
+        "description": "Equip this shader to change the color of your gear.",
+        "name": "Shattered Sky",
+        "icon": "/common/destiny2_content/icons/b7e25f7d1ca4a94e4e6d1e3fbe99ee45.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 3089508706,
+      "acquisitionInfo": {
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        2911157486
+      ],
+      "hash": 4268663426,
+      "index": 9061,
+      "redacted": false,
+      "blacklisted": false
+    },
+    "4268663427": {
+      "displayProperties": {
+        "description": "Equip this shader to change the color of your gear.",
+        "name": "Bright Warning",
+        "icon": "/common/destiny2_content/icons/e8ce15878fb10dad6b37deb25e030558.jpg",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "sourceString": "Source: Exploring Europa",
+      "sourceHash": 1148859274,
+      "itemHash": 3089508707,
+      "acquisitionInfo": {
+        "runOnlyAcquisitionRewardSite": false
+      },
+      "stateInfo": {
+        "requirements": {
+          "entitlementUnavailableMessage": ""
+        }
+      },
+      "presentationNodeType": 1,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        1369220652,
+        2092820752,
+        4102170061,
+        2911157486
+      ],
+      "hash": 4268663427,
+      "index": 9060,
+      "redacted": false,
+      "blacklisted": false
+    }
+  }
+}

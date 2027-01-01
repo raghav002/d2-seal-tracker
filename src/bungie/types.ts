@@ -23,6 +23,7 @@ export interface PresentationNodeDefinition {
   children: {
     presentationNodes: { presentationNodeHash: number }[];
     records: { recordHash: number }[];
+    collectibles?: { collectibleHash: number }[];
   };
   redacted: boolean;
 }
@@ -49,6 +50,26 @@ export interface ObjectiveDefinition {
 }
 
 export type ObjectiveTable = Record<string, ObjectiveDefinition>;
+
+export interface CollectibleDefinition {
+  hash: number;
+  displayProperties: DisplayProperties;
+  /** Free-text "how to get it", e.g. 'Source: "Chief Investigator" Triumph'. */
+  sourceString: string;
+  itemHash: number;
+  redacted: boolean;
+}
+
+export type CollectibleTable = Record<string, CollectibleDefinition>;
+
+/** DestinyCollectibleState bit flags. */
+export const CollectibleState = {
+  NotAcquired: 1,
+  Obscured: 2,
+  Invisible: 4,
+} as const;
+
+export type CollectibleComponentMap = Record<string, { state: number }>;
 
 /** DestinyRecordState bit flags. */
 export const RecordState = {
@@ -93,6 +114,11 @@ export interface ProfileResponse {
   };
   characters?: {
     data?: Record<string, { characterId: string; classType: number }>;
+    privacy: number;
+  };
+  profileCollectibles?: { data?: { collectibles: CollectibleComponentMap }; privacy: number };
+  characterCollectibles?: {
+    data?: Record<string, { collectibles: CollectibleComponentMap }>;
     privacy: number;
   };
 }
