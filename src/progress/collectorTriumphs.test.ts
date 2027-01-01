@@ -111,6 +111,39 @@ describe('Collector Triumphs', () => {
     expect(triumph(input({ collectibles: undefined }), BEYOND_LIGHT, EUROPAN_COLLECTOR).breakdown.kind).toBe('counter');
   });
 
+  describe('rewarding Triumph', () => {
+    const LAST_FLIGHT_HOME = 155612418; // item rewarded by the "Europan Tour" Triumph
+    const EUROPAN_TOUR = 1961610045;
+    const withTour = { ...(records as unknown as RecordTable), ...(badgeFixture.records as unknown as RecordTable) };
+    const collectible = (detailInput: SealDetailInput, hash: number) => {
+      const t = triumph(detailInput, BEYOND_LIGHT, EUROPAN_COLLECTOR);
+      if (t.breakdown.kind !== 'collectibles') throw new Error('expected a collectibles breakdown');
+      return t.breakdown.collectibles.find((c) => c.hash === hash)!;
+    };
+
+    it("names the Triumph whose reward is the Collectible's item", () => {
+      expect(collectible(input({ records: withTour }), LAST_FLIGHT_HOME).rewardedBy).toEqual({
+        hash: EUROPAN_TOUR,
+        name: 'Europan Tour',
+      });
+    });
+
+    it('shows only the source text when no Triumph rewards the item', () => {
+      // A weapon in every class set (so it's in the Titan set shown on a tie) that no Triumph rewards.
+      const weapon = collectible(input({ records: withTour }), shared.find((h) => h !== LAST_FLIGHT_HOME)!);
+
+      expect(weapon.rewardedBy).toBeUndefined();
+      expect(weapon.source).toMatch(/\S/);
+    });
+
+    it('names no Triumph when several differently named Triumphs reward the item', () => {
+      const tour = withTour[EUROPAN_TOUR];
+      const rival = { ...tour, hash: 42, displayProperties: { ...tour.displayProperties, name: 'Another Triumph' } };
+
+      expect(collectible(input({ records: { ...withTour, 42: rival } }), LAST_FLIGHT_HOME).rewardedBy).toBeUndefined();
+    });
+  });
+
   it('reports Collectibles as unavailable when the component returned no data', () => {
     expect(checkProgressAvailability(input({ profileCollectibles: undefined }))).toEqual({
       available: false,

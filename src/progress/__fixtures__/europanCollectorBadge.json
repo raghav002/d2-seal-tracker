@@ -1553,5 +1553,72 @@
       "redacted": false,
       "blacklisted": false
     }
+  },
+  "records": {
+    "1961610045": {
+      "displayProperties": {
+        "description": "Earn a score of 1400 or more in the Europa Destination Triumphs.",
+        "name": "Europan Tour",
+        "icon": "/common/destiny2_content/icons/7704bec77be6fc4b696d0849679bc815.png",
+        "iconHash": 0,
+        "hasIcon": true
+      },
+      "scope": 0,
+      "objectiveHashes": [
+        1101589046
+      ],
+      "recordValueStyle": 0,
+      "forTitleGilding": false,
+      "shouldShowLargeIcons": false,
+      "titleInfo": {
+        "hasTitle": false
+      },
+      "completionInfo": {
+        "partialCompletionObjectiveCountThreshold": 0,
+        "ScoreValue": 0,
+        "shouldFireToast": true,
+        "toastStyle": 1
+      },
+      "stateInfo": {
+        "featuredPriority": 2147483647,
+        "obscuredName": "",
+        "obscuredDescription": "",
+        "completeUnlockHash": 0,
+        "claimedUnlockHash": 0,
+        "completedCounterUnlockValueHash": 0
+      },
+      "requirements": {
+        "entitlementUnavailableMessage": ""
+      },
+      "expirationInfo": {
+        "hasExpiration": false,
+        "description": ""
+      },
+      "intervalInfo": {
+        "intervalObjectives": [],
+        "intervalRewards": [],
+        "originalObjectiveArrayInsertionIndex": 0,
+        "isIntervalVersionedFromNormalRecord": false
+      },
+      "rewardItems": [
+        {
+          "itemHash": 3376331270,
+          "quantity": 1,
+          "hasConditionalVisibility": false
+        }
+      ],
+      "anyRewardHasConditionalVisibility": false,
+      "recordTypeName": "Triumphs",
+      "presentationNodeType": 3,
+      "traitIds": [],
+      "traitHashes": [],
+      "parentNodeHashes": [
+        135736218
+      ],
+      "hash": 1961610045,
+      "index": 1541,
+      "redacted": false,
+      "blacklisted": false
+    }
   }
 }

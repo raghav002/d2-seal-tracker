@@ -38,6 +38,8 @@ export interface RecordDefinition {
   objectiveHashes?: number[];
   intervalInfo?: { intervalObjectives: { intervalObjectiveHash: number }[] };
   stateInfo?: { obscuredName: string; obscuredDescription: string };
+  /** Items granted for completing the Triumph; matches a Collectible's itemHash. */
+  rewardItems?: { itemHash: number }[];
   redacted: boolean;
 }
 

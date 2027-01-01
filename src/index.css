@@ -449,6 +449,11 @@ a.seal-card:hover {
   color: var(--gold);
 }
 
+.collectible-reward {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 .collectible-source {
   color: var(--text-muted);
   overflow-wrap: anywhere;
