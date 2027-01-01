@@ -1,4 +1,7 @@
 import {
+  CollectibleState,
+  type CollectibleComponentMap,
+  type CollectibleTable,
   RecordState,
   type ObjectiveProgress,
   type ObjectiveTable,
@@ -19,6 +22,12 @@ export interface SealProgressInput {
   characterRecords: Record<string, { records: RecordComponentMap }> | undefined;
   /** Each character's class (0 Titan, 1 Hunter, 2 Warlock), keyed by character id. */
   characters?: Record<string, { classType: number }>;
+  /** Collector Triumph hash -> the Collections Badge that breaks it down (the committed mapping). */
+  collectorBadges?: Record<string, number>;
+  /** Profile-scoped Collectible states. */
+  profileCollectibles?: CollectibleComponentMap;
+  /** Per-character Collectible states (e.g. armour), keyed by character id. */
+  characterCollectibles?: Record<string, { collectibles: CollectibleComponentMap }>;
 }
 
 const CLASS_NAMES = ['Titan', 'Hunter', 'Warlock'];
@@ -103,9 +112,9 @@ function sealCompletion(
   };
 }
 
-export type ProgressAvailability =
-  | { available: true }
-  | { available: false; missing: ('profile Triumph records' | 'character Triumph records')[] };
+type ProgressData = 'profile Triumph records' | 'character Triumph records' | 'Collectibles';
+
+export type ProgressAvailability = { available: true } | { available: false; missing: ProgressData[] };
 
 /**
  * Whether the profile actually returned the progress data the tracker needs.
@@ -113,15 +122,30 @@ export type ProgressAvailability =
  * Bungie's own privacy flag isn't a usable signal: records come back marked Private with full data.
  */
 export function checkProgressAvailability(input: SealProgressInput): ProgressAvailability {
-  const missing: ('profile Triumph records' | 'character Triumph records')[] = [];
+  const missing: ProgressData[] = [];
   if (input.profileRecords === undefined) missing.push('profile Triumph records');
   if (input.characterRecords === undefined) missing.push('character Triumph records');
+  // Collectibles only matter when some Triumph is broken down by a Badge.
+  if (Object.keys(input.collectorBadges ?? {}).length > 0 && input.profileCollectibles === undefined) {
+    missing.push('Collectibles');
+  }
   return missing.length ? { available: false, missing } : { available: true };
 }
 
 export interface SealDetailInput extends SealProgressInput {
   records: RecordTable;
   objectives: ObjectiveTable;
+  /** Needed for Collector Triumphs; without it they fall back to their counter. */
+  collectibles?: CollectibleTable;
+}
+
+export interface CollectibleView {
+  hash: number;
+  name: string;
+  icon: string | undefined;
+  acquired: boolean;
+  /** Bungie's "how to get it" text, e.g. 'Source: "Chief Investigator" Triumph'. */
+  source: string;
 }
 
 export interface ObjectiveView {
@@ -133,10 +157,21 @@ export interface ObjectiveView {
   complete: boolean;
 }
 
-/** How far a Triumph can be broken down: named Objectives, or a single counter. */
+/**
+ * How far a Triumph can be broken down: named Objectives, a single counter, or (for a
+ * Collector Triumph) the Collectibles of its Badge's class set closest to complete.
+ */
 export type TriumphBreakdown =
   | { kind: 'objectives'; objectives: ObjectiveView[] }
-  | { kind: 'counter'; counter: ObjectiveView };
+  | { kind: 'counter'; counter: ObjectiveView }
+  | {
+      kind: 'collectibles';
+      /** The class set shown: the one with the most Collectibles acquired. */
+      className: string;
+      acquired: number;
+      total: number;
+      collectibles: CollectibleView[];
+    };
 
 export interface TriumphView {
   hash: number;
@@ -192,11 +227,58 @@ function buildTriumph(def: RecordDefinition, input: SealDetailInput): TriumphVie
     complete,
     secret: component !== undefined && (component.state & RecordState.Obscured) !== 0,
     unavailable: component !== undefined && (component.state & RecordState.Invisible) !== 0,
-    breakdown: buildBreakdown(def, component, complete, input.objectives),
+    breakdown: buildCollectorBreakdown(def.hash, input) ?? buildBreakdown(def, component, complete, input.objectives),
     ...(characterId && {
       character: { characterId, className: (classType !== undefined && CLASS_NAMES[classType]) || 'Character' },
     }),
   };
+}
+
+/**
+ * For a Collector Triumph in the mapping: its Badge's class set with the most Collectibles
+ * acquired (first class on ties). Undefined when the Triumph isn't mapped or the data is missing.
+ */
+function buildCollectorBreakdown(recordHash: number, input: SealDetailInput): TriumphBreakdown | undefined {
+  const badge = input.presentationNodes[input.collectorBadges?.[recordHash] ?? -1];
+  if (!badge || !input.collectibles) return undefined;
+
+  let best: Extract<TriumphBreakdown, { kind: 'collectibles' }> | undefined;
+  for (const { presentationNodeHash } of badge.children.presentationNodes) {
+    const classSet = input.presentationNodes[presentationNodeHash];
+    if (!classSet) continue;
+    const collectibles = (classSet.children.collectibles ?? [])
+      .map(({ collectibleHash }) => input.collectibles![collectibleHash])
+      .filter((def) => def !== undefined)
+      .map(
+        (def): CollectibleView => ({
+          hash: def.hash,
+          name: def.displayProperties.name,
+          icon: def.displayProperties.hasIcon ? def.displayProperties.icon : undefined,
+          acquired: isAcquired(def.hash, input),
+          source: def.sourceString,
+        }),
+      );
+    const acquired = collectibles.filter((c) => c.acquired).length;
+    if (!best || acquired > best.acquired) {
+      best = {
+        kind: 'collectibles',
+        className: classSet.displayProperties.name,
+        acquired,
+        total: collectibles.length,
+        collectibles,
+      };
+    }
+  }
+  return best;
+}
+
+/** Acquired at profile level or on any character (per-character Collectibles, e.g. armour). */
+function isAcquired(collectibleHash: number, input: SealProgressInput): boolean {
+  const states = [
+    input.profileCollectibles?.[collectibleHash],
+    ...Object.values(input.characterCollectibles ?? {}).map((c) => c.collectibles[collectibleHash]),
+  ];
+  return states.some((s) => s !== undefined && (s.state & CollectibleState.NotAcquired) === 0);
 }
 
 function buildBreakdown(

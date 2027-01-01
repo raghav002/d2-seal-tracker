@@ -1,5 +1,11 @@
 import { BUNGIE_ORIGIN } from './bungie/client';
-import type { ObjectiveView, SealDetail, TriumphView } from './progress/sealProgress';
+import type {
+  CollectibleView,
+  ObjectiveView,
+  SealDetail,
+  TriumphBreakdown,
+  TriumphView,
+} from './progress/sealProgress';
 import { percent } from './SealGrid';
 import { gridHref } from './useHashRoute';
 
@@ -68,18 +74,77 @@ function Triumph({ triumph }: { triumph: TriumphView }) {
           )}
         </h3>
         <p className="triumph-description">{triumph.description}</p>
-        {triumph.breakdown.kind === 'objectives' ? (
-          <ul className="objective-list">
-            {triumph.breakdown.objectives.map((o) => (
-              <li key={o.hash} data-complete={o.complete}>
-                <span aria-hidden>{o.complete ? '✓' : '○'}</span> {o.label}
-                {o.completionValue > 1 && <Progress objective={o} />}
-              </li>
+        <Breakdown breakdown={triumph.breakdown} triumphComplete={triumph.complete} />
+      </div>
+    </li>
+  );
+}
+
+function Breakdown({ breakdown, triumphComplete }: { breakdown: TriumphBreakdown; triumphComplete: boolean }) {
+  switch (breakdown.kind) {
+    case 'objectives':
+      return (
+        <ul className="objective-list">
+          {breakdown.objectives.map((o) => (
+            <li key={o.hash} data-complete={o.complete}>
+              <span aria-hidden>{o.complete ? '✓' : '○'}</span> {o.label}
+              {o.completionValue > 1 && <Progress objective={o} />}
+            </li>
+          ))}
+        </ul>
+      );
+    case 'counter':
+      return <Progress objective={breakdown.counter} showLabel />;
+    case 'collectibles':
+      return <CollectibleSet set={breakdown} triumphComplete={triumphComplete} />;
+  }
+}
+
+function CollectibleSet({
+  set,
+  triumphComplete,
+}: {
+  set: Extract<TriumphBreakdown, { kind: 'collectibles' }>;
+  triumphComplete: boolean;
+}) {
+  const missing = set.collectibles.filter((c) => !c.acquired);
+  const have = set.collectibles.filter((c) => c.acquired);
+  return (
+    <div className="collectible-set">
+      <p className="collectible-summary">
+        {set.className} set: {set.acquired} / {set.total} collected
+        {!triumphComplete && missing.length > 0 && ` · ${missing.length} to go`}
+      </p>
+      {missing.length > 0 && (
+        <ul className="collectible-list">
+          {missing.map((c) => (
+            <CollectibleRow key={c.hash} collectible={c} />
+          ))}
+        </ul>
+      )}
+      {have.length > 0 && (
+        <details>
+          <summary>{have.length} collected</summary>
+          <ul className="collectible-list">
+            {have.map((c) => (
+              <CollectibleRow key={c.hash} collectible={c} />
             ))}
           </ul>
-        ) : (
-          <Progress objective={triumph.breakdown.counter} showLabel />
-        )}
+        </details>
+      )}
+    </div>
+  );
+}
+
+function CollectibleRow({ collectible }: { collectible: CollectibleView }) {
+  return (
+    <li className="collectible" data-acquired={collectible.acquired}>
+      {collectible.icon && <img src={BUNGIE_ORIGIN + collectible.icon} alt="" width={32} height={32} loading="lazy" />}
+      <div>
+        <span>
+          <span aria-hidden>{collectible.acquired ? '✓' : '○'}</span> {collectible.name}
+        </span>
+        {!collectible.acquired && collectible.source && <small className="collectible-source">{collectible.source}</small>}
       </div>
     </li>
   );

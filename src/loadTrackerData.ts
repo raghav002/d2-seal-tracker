@@ -1,7 +1,13 @@
 import { BungieClient, type DefinitionTables, type Player } from './bungie/client';
 import { cachedDefinitionTable } from './bungie/definitionCache';
 import type { ManifestInfo } from './bungie/types';
+import collectorBadgeMap from './progress/collectorBadges.json';
 import type { SealDetailInput } from './progress/sealProgress';
+
+/** Collector Triumph hash -> Badge hash, from the reviewed, committed mapping file. */
+const collectorBadges: Record<string, number> = Object.fromEntries(
+  collectorBadgeMap.mappings.map((m) => [m.triumphHash, m.badgeHash]),
+);
 
 export interface TrackerData {
   player: Player;
@@ -19,10 +25,11 @@ export async function loadTrackerData(apiKey: string, bungieName: string): Promi
     client.getManifest(),
     client.findPlayer(bungieName),
   ]);
-  const [presentationNodes, records, objectives, profile] = await Promise.all([
+  const [presentationNodes, records, objectives, collectibles, profile] = await Promise.all([
     definitions(client, manifest, 'DestinyPresentationNodeDefinition'),
     definitions(client, manifest, 'DestinyRecordDefinition'),
     definitions(client, manifest, 'DestinyObjectiveDefinition'),
+    definitions(client, manifest, 'DestinyCollectibleDefinition'),
     loadProfileState(client, player),
   ]);
 
@@ -33,6 +40,8 @@ export async function loadTrackerData(apiKey: string, bungieName: string): Promi
       presentationNodes,
       records,
       objectives,
+      collectibles,
+      collectorBadges,
       ...profile,
     },
     profileFetchedAt: new Date(),
@@ -56,5 +65,7 @@ async function loadProfileState(client: BungieClient, player: Player) {
     profileRecords: profile.profileRecords?.data?.records,
     characterRecords: profile.characterRecords?.data,
     characters: profile.characters?.data,
+    profileCollectibles: profile.profileCollectibles?.data?.collectibles,
+    characterCollectibles: profile.characterCollectibles?.data,
   } satisfies Partial<SealDetailInput>;
 }
