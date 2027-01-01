@@ -103,7 +103,7 @@ function sealCompletion(
       complete: isComplete(title) || completedTriumphs >= counter.completionValue,
     };
   }
-  const triumphHashes = node.children.records.map((r) => r.recordHash);
+  const triumphHashes = node.children.records.map((r) => r.recordHash).filter((hash) => !isInvisible(hash, input));
   const completedTriumphs = triumphHashes.filter((hash) => isTriumphComplete(hash, input)).length;
   return {
     completedTriumphs,
@@ -185,11 +185,6 @@ export interface TriumphView {
    * real name and description, which come straight from the definition; this marks it as secret.
    */
   secret: boolean;
-  /**
-   * Bungie marks this Triumph Invisible: the game hides it entirely, typically a past season's
-   * or event's Triumph. It doesn't count toward the Title.
-   */
-  unavailable: boolean;
   /** For per-character Triumphs: the character whose progress is shown (the one furthest along). */
   character?: { characterId: string; className: string };
 }
@@ -199,13 +194,18 @@ export interface SealDetail {
   triumphs: TriumphView[];
 }
 
-/** One Seal's Triumphs, broken down as far as the API allows, incomplete first. */
+/**
+ * One Seal's Triumphs, broken down as far as the API allows, incomplete first.
+ * Invisible Triumphs are left out: the game hides them entirely (typically a past season's or
+ * event's Triumphs) and they don't count toward the Title.
+ */
 export function buildSealDetail(input: SealDetailInput, sealHash: number): SealDetail | undefined {
   const seal = buildSealGrid(input).find((s) => s.hash === sealHash);
   const node = input.presentationNodes[sealHash];
   if (!seal || !node) return undefined;
 
   const triumphs = node.children.records
+    .filter(({ recordHash }) => !isInvisible(recordHash, input))
     .map(({ recordHash }) => input.records[recordHash])
     .filter((def) => def !== undefined)
     .map((def) => buildTriumph(def, input));
@@ -226,7 +226,6 @@ function buildTriumph(def: RecordDefinition, input: SealDetailInput): TriumphVie
     icon: def.displayProperties.hasIcon ? def.displayProperties.icon : undefined,
     complete,
     secret: component !== undefined && (component.state & RecordState.Obscured) !== 0,
-    unavailable: component !== undefined && (component.state & RecordState.Invisible) !== 0,
     breakdown: buildCollectorBreakdown(def.hash, input) ?? buildBreakdown(def, component, complete, input.objectives),
     ...(characterId && {
       character: { characterId, className: (classType !== undefined && CLASS_NAMES[classType]) || 'Character' },
@@ -359,6 +358,12 @@ function isComplete(component: RecordComponent | undefined): boolean {
   const stages = component.intervalObjectives ?? [];
   if (stages.length > 0) return stages[stages.length - 1].complete;
   return (component.state & RecordState.ObjectiveNotCompleted) === 0;
+}
+
+/** Bungie hides this Triumph entirely for the player (record state Invisible). */
+function isInvisible(recordHash: number, input: SealProgressInput): boolean {
+  const { component } = pickRecordComponent(recordHash, input);
+  return component !== undefined && (component.state & RecordState.Invisible) !== 0;
 }
 
 /** A Triumph is complete once its objectives are done, at profile level or on any character. */
