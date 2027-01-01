@@ -63,6 +63,22 @@ export function buildSealGrid(input: SealProgressInput): SealSummary[] {
   return seals.sort((a, b) => b.fractionComplete - a.fractionComplete);
 }
 
+export type ProgressAvailability =
+  | { available: true }
+  | { available: false; missing: ('profile Triumph records' | 'character Triumph records')[] };
+
+/**
+ * Whether the profile actually returned the progress data the tracker needs.
+ * Check this before building views: missing data must read as "unavailable", never as zero progress.
+ * Bungie's own privacy flag isn't a usable signal: records come back marked Private with full data.
+ */
+export function checkProgressAvailability(input: SealProgressInput): ProgressAvailability {
+  const missing: ('profile Triumph records' | 'character Triumph records')[] = [];
+  if (input.profileRecords === undefined) missing.push('profile Triumph records');
+  if (input.characterRecords === undefined) missing.push('character Triumph records');
+  return missing.length ? { available: false, missing } : { available: true };
+}
+
 export interface SealDetailInput extends SealProgressInput {
   records: RecordTable;
   objectives: ObjectiveTable;

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import presentationNodes from './__fixtures__/presentationNodes.json';
 import { RecordState, type PresentationNodeTable, type RecordComponentMap } from '../bungie/types';
-import { buildSealGrid, type SealProgressInput } from './sealProgress';
+import { buildSealGrid, checkProgressAvailability, type SealProgressInput } from './sealProgress';
 
 const ACTIVE_ROOT = 616318467;
 const BEYOND_LIGHT = 79180995;
@@ -66,6 +66,21 @@ describe('buildSealGrid', () => {
     const grid = buildSealGrid(input({ profileRecords: undefined, characterRecords: undefined }));
 
     expect(grid.every((s) => s.completedTriumphs === 0)).toBe(true);
+  });
+
+  it('reports progress as unavailable when record data is missing, rather than as zero', () => {
+    expect(checkProgressAvailability(input({ profileRecords: undefined, characterRecords: undefined }))).toEqual({
+      available: false,
+      missing: ['profile Triumph records', 'character Triumph records'],
+    });
+    expect(checkProgressAvailability(input({ characterRecords: undefined }))).toEqual({
+      available: false,
+      missing: ['character Triumph records'],
+    });
+  });
+
+  it('reports progress as available when both record components returned data', () => {
+    expect(checkProgressAvailability(input())).toEqual({ available: true });
   });
 
   it('counts a per-character Triumph complete when any one character has finished it', () => {

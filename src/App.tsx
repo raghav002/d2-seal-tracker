@@ -1,20 +1,23 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { readConfig } from './config';
-import { loadTrackerData, type TrackerData } from './loadTrackerData';
-import { buildSealDetail, buildSealGrid } from './progress/sealProgress';
+import { describeLoadError, type LoadErrorMessage } from './describeLoadError';
+import { loadTrackerData, refreshProfile, type TrackerData } from './loadTrackerData';
+import { buildSealDetail, buildSealGrid, checkProgressAvailability } from './progress/sealProgress';
 import { SealDetailView } from './SealDetailView';
 import { SealGrid } from './SealGrid';
 import { useHashRoute } from './useHashRoute';
 
-type LoadState =
-  | { status: 'loading' }
-  | { status: 'error'; message: string }
-  | { status: 'ready'; data: TrackerData };
+interface LoadState {
+  data?: TrackerData;
+  /** What's being fetched right now, if anything. */
+  busy?: 'initial' | 'refresh';
+  error?: LoadErrorMessage;
+}
 
 export function App() {
   const config = readConfig();
   const route = useHashRoute();
-  const [state, setState] = useState<LoadState>({ status: 'loading' });
+  const [state, setState] = useState<LoadState>({ busy: 'initial' });
 
   const apiKey = 'apiKey' in config ? config.apiKey : undefined;
   const bungieName = 'bungieName' in config ? config.bungieName : undefined;
@@ -23,16 +26,28 @@ export function App() {
     if (!apiKey || !bungieName) return;
     let cancelled = false;
     loadTrackerData(apiKey, bungieName).then(
-      (data) => !cancelled && setState({ status: 'ready', data }),
-      (err: unknown) =>
-        !cancelled && setState({ status: 'error', message: err instanceof Error ? err.message : String(err) }),
+      (data) => !cancelled && setState({ data }),
+      (err: unknown) => !cancelled && setState({ error: describeLoadError(err) }),
     );
     return () => {
       cancelled = true;
     };
   }, [apiKey, bungieName]);
 
-  const data = state.status === 'ready' ? state.data : undefined;
+  const refresh = useCallback(() => {
+    if (!apiKey || !bungieName || state.busy) return;
+    const previous = state.data;
+    setState({ data: previous, busy: previous ? 'refresh' : 'initial' });
+    // Without a first load to build on (it failed), retry the whole thing.
+    (previous ? refreshProfile(apiKey, previous) : loadTrackerData(apiKey, bungieName)).then(
+      (data) => setState({ data }),
+      // Keep the last good data on screen, clearly marked as stale by the error.
+      (err: unknown) => setState({ data: previous, error: describeLoadError(err) }),
+    );
+  }, [apiKey, bungieName, state]);
+
+  const data = state.data;
+  const availability = useMemo(() => (data ? checkProgressAvailability(data.progressInput) : undefined), [data]);
   const seals = useMemo(() => (data ? buildSealGrid(data.progressInput) : []), [data]);
   const detail = useMemo(
     () => (data && route.page === 'seal' ? buildSealDetail(data.progressInput, route.sealHash) : undefined),
@@ -60,15 +75,49 @@ export function App() {
 
   return (
     <main>
-      <h1>D2 Seal Tracker</h1>
-      {state.status === 'loading' && <p>Loading…</p>}
-      {state.status === 'error' && <p role="alert">Couldn't load your Seals: {state.message}</p>}
-      {data && (
-        <>
-          <p>{data.playerName}</p>
-          {route.page === 'grid' ? <SealGrid seals={seals} /> : <SealDetailView detail={detail} />}
-        </>
+      <header className="app-header">
+        <h1>D2 Seal Tracker</h1>
+        {(data || state.error) && (
+          <div className="refresh">
+            <button type="button" onClick={refresh} disabled={state.busy !== undefined}>
+              {state.busy ? 'Refreshing…' : 'Refresh'}
+            </button>
+            {data && (
+              <span className="updated">
+                {data.player.displayName} · updated {data.profileFetchedAt.toLocaleTimeString([], { timeStyle: 'short' })}
+              </span>
+            )}
+          </div>
+        )}
+      </header>
+
+      {state.busy === 'initial' && (
+        <p role="status" className="loading">
+          Loading your Seals… The first load downloads Bungie's Triumph data, so it can take a few seconds.
+        </p>
       )}
+
+      {state.error && (
+        <div role="alert" className="error">
+          <strong>{state.error.title}</strong>
+          <p>{state.error.detail}</p>
+          {data && <p>Showing your progress from the last successful update.</p>}
+        </div>
+      )}
+
+      {availability && !availability.available && (
+        <div role="alert" className="error">
+          <strong>Your Triumph progress isn't available</strong>
+          <p>
+            Bungie didn't return your {availability.missing.join(' or ')}. Progress is hidden rather than shown as zero.
+            This can happen during Bungie maintenance or if profile sharing is restricted; try refreshing later.
+          </p>
+        </div>
+      )}
+
+      {data &&
+        availability?.available &&
+        (route.page === 'grid' ? <SealGrid seals={seals} /> : <SealDetailView detail={detail} />)}
     </main>
   );
 }
