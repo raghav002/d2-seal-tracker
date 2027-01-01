@@ -147,3 +147,13 @@ a.seal-card {
   font-size: 0.75rem;
   font-weight: normal;
 }
+
+.secret-label {
+  margin-left: 6px;
+  padding: 0 6px;
+  border: 1px dashed currentColor;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: normal;
+  font-style: italic;
+}

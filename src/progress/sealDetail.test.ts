@@ -159,6 +159,29 @@ describe('buildSealDetail', () => {
     expect(t.breakdown).toMatchObject({ kind: 'counter', counter: { progress: 0, completionValue: 7 } });
   });
 
+  describe('Secret Triumphs', () => {
+    it('shows the real name and description, marked secret, while the game hides it', () => {
+      // Live state for an undiscovered secret: Obscured | ObjectiveNotCompleted (12).
+      const detail = buildSealDetail(
+        input({ [MASTERFUL_SABOTEUR]: { state: RecordState.Obscured | incomplete } }),
+        BEYOND_LIGHT,
+      );
+
+      const t = triumph(detail, MASTERFUL_SABOTEUR);
+      expect(t.secret).toBe(true);
+      expect(t.name).toBe('Masterful Saboteur');
+      expect(t.description).toBe(
+        (records as unknown as RecordTable)[MASTERFUL_SABOTEUR].displayProperties.description,
+      );
+    });
+
+    it('is not marked secret once discovered', () => {
+      const t = triumph(buildSealDetail(input({ [MASTERFUL_SABOTEUR]: { state: incomplete } }), BEYOND_LIGHT), MASTERFUL_SABOTEUR);
+
+      expect(t.secret).toBe(false);
+    });
+  });
+
   describe('per-character Triumphs', () => {
     const AUGMENTS = [2181119074, 2181119075, 2181119072, 2181119073, 2181119078, 2181119079, 2181119076, 2181119077];
     /** Augmented Obsession state with the augments at these indexes done. */

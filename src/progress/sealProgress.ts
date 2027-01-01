@@ -109,6 +109,11 @@ export interface TriumphView {
   icon: string | undefined;
   complete: boolean;
   breakdown: TriumphBreakdown;
+  /**
+   * The game hides this Triumph behind a vague hint until discovered. The app still shows its
+   * real name and description, which come straight from the definition; this marks it as secret.
+   */
+  secret: boolean;
   /** For per-character Triumphs: the character whose progress is shown (the one furthest along). */
   character?: { characterId: string; className: string };
 }
@@ -144,6 +149,7 @@ function buildTriumph(def: RecordDefinition, input: SealDetailInput): TriumphVie
     description: def.displayProperties.description,
     icon: def.displayProperties.hasIcon ? def.displayProperties.icon : undefined,
     complete,
+    secret: component !== undefined && (component.state & RecordState.Obscured) !== 0,
     breakdown: buildBreakdown(def, component, complete, input.objectives),
     ...(characterId && {
       character: { characterId, className: (classType !== undefined && CLASS_NAMES[classType]) || 'Character' },
