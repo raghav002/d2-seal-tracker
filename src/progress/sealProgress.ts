@@ -146,6 +146,8 @@ export interface CollectibleView {
   acquired: boolean;
   /** Bungie's "how to get it" text, e.g. 'Source: "Chief Investigator" Triumph'. */
   source: string;
+  /** The Triumph whose reward is this Collectible's item, when exactly one Triumph gives it. */
+  rewardedBy?: { hash: number; name: string };
 }
 
 export interface ObjectiveView {
@@ -255,6 +257,7 @@ function buildCollectorBreakdown(recordHash: number, input: SealDetailInput): Tr
           icon: def.displayProperties.hasIcon ? def.displayProperties.icon : undefined,
           acquired: isAcquired(def.hash, input),
           source: def.sourceString,
+          ...withRewardingTriumph(def.itemHash, input.records),
         }),
       );
     const acquired = collectibles.filter((c) => c.acquired).length;
@@ -269,6 +272,39 @@ function buildCollectorBreakdown(recordHash: number, input: SealDetailInput): Tr
     }
   }
   return best;
+}
+
+/**
+ * The Triumph that rewards an item, when the link is unambiguous: exactly one distinct named
+ * Triumph lists the item in its rewards. Items such as Bright Dust or raid loot are rewarded by
+ * many Triumphs, where Bungie's source text alone says it better.
+ */
+function withRewardingTriumph(itemHash: number, records: RecordTable): Pick<CollectibleView, 'rewardedBy'> {
+  const candidates = rewardIndex(records).get(itemHash) ?? [];
+  const names = new Set(candidates.map((r) => r.displayProperties.name));
+  if (names.size !== 1) return {};
+  const [record] = candidates;
+  return { rewardedBy: { hash: record.hash, name: record.displayProperties.name } };
+}
+
+const rewardIndexes = new WeakMap<RecordTable, Map<number, RecordDefinition[]>>();
+
+/** item hash -> Triumphs that reward it; built once per record table. */
+function rewardIndex(records: RecordTable): Map<number, RecordDefinition[]> {
+  let index = rewardIndexes.get(records);
+  if (!index) {
+    index = new Map();
+    for (const record of Object.values(records)) {
+      if (record.redacted || !record.displayProperties.name) continue;
+      for (const { itemHash } of record.rewardItems ?? []) {
+        const list = index.get(itemHash) ?? [];
+        list.push(record);
+        index.set(itemHash, list);
+      }
+    }
+    rewardIndexes.set(records, index);
+  }
+  return index;
 }
 
 /** Acquired at profile level or on any character (per-character Collectibles, e.g. armour). */

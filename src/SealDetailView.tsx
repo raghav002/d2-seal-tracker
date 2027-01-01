@@ -139,6 +139,9 @@ function CollectibleRow({ collectible }: { collectible: CollectibleView }) {
         <span>
           <span aria-hidden>{collectible.acquired ? '✓' : '○'}</span> {collectible.name}
         </span>
+        {!collectible.acquired && collectible.rewardedBy && (
+          <small className="collectible-reward">Reward from the “{collectible.rewardedBy.name}” Triumph</small>
+        )}
         {!collectible.acquired && collectible.source && <small className="collectible-source">{collectible.source}</small>}
       </div>
     </li>
