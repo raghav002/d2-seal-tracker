@@ -83,6 +83,57 @@ export function buildChecklist(def: ChecklistDefinition, input: ChecklistInput):
   };
 }
 
+export interface DestinationGroup {
+  destination: string;
+  found: number;
+  total: number;
+  complete: boolean;
+  /** This destination's part of each checklist (mixed lists like Region Chests are split). */
+  checklists: ChecklistView[];
+}
+
+export const OTHER_DESTINATION = 'Other';
+
+/**
+ * Checklists grouped by destination. A checklist spanning several destinations (Region Chests,
+ * Lost Sectors) appears in each, with just that destination's entries. Unfinished destinations
+ * come first, then alphabetical; "Other" (no known destination) goes last.
+ *
+ * @param entryDestinations checklist entry hash -> destination (the reviewed, committed mapping)
+ */
+export function buildChecklistGroups(
+  input: ChecklistInput,
+  entryDestinations: Record<string, string>,
+): DestinationGroup[] {
+  const byDestination = new Map<string, ChecklistView[]>();
+  for (const checklist of buildChecklists(input)) {
+    const parts = new Map<string, ChecklistEntryView[]>();
+    for (const entry of checklist.entries) {
+      const destination = entryDestinations[entry.hash] ?? OTHER_DESTINATION;
+      parts.set(destination, [...(parts.get(destination) ?? []), entry]);
+    }
+    for (const [destination, entries] of parts) {
+      const found = entries.filter((e) => e.found).length;
+      const part = { ...checklist, entries, found, total: entries.length, complete: found === entries.length };
+      byDestination.set(destination, [...(byDestination.get(destination) ?? []), part]);
+    }
+  }
+
+  const groups = [...byDestination].map(([destination, checklists]): DestinationGroup => {
+    const found = checklists.reduce((n, c) => n + c.found, 0);
+    const total = checklists.reduce((n, c) => n + c.total, 0);
+    // Within a destination: unfinished first, closest to done first (stable).
+    checklists.sort((a, b) => Number(a.complete) - Number(b.complete) || b.found / b.total - a.found / a.total);
+    return { destination, found, total, complete: found === total, checklists };
+  });
+  return groups.sort(
+    (a, b) =>
+      Number(a.complete) - Number(b.complete) ||
+      Number(a.destination === OTHER_DESTINATION) - Number(b.destination === OTHER_DESTINATION) ||
+      a.destination.localeCompare(b.destination),
+  );
+}
+
 /** Whether the profile returned checklist state at all: missing must read as unavailable, not zero. */
 export function checklistsAvailable(input: ChecklistInput): boolean {
   return input.profileChecklists !== undefined;

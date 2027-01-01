@@ -11,7 +11,7 @@ import {
   type PresentationNodeTable,
   type RecordTable,
 } from '../bungie/types';
-import { buildChecklists, checklistsAvailable, type ChecklistInput } from './checklists';
+import { buildChecklistGroups, buildChecklists, checklistsAvailable, type ChecklistInput } from './checklists';
 import { buildSealDetail, checkProgressAvailability, type SealDetailInput } from './sealProgress';
 
 const JADE_RABBITS = 1912364094; // per-character
@@ -94,6 +94,46 @@ describe('buildChecklists', () => {
   it('reports checklists as unavailable when the profile returned no checklist data', () => {
     expect(checklistsAvailable(input({ profileChecklists: undefined }))).toBe(false);
     expect(checklistsAvailable(input())).toBe(true);
+  });
+});
+
+describe('buildChecklistGroups', () => {
+  const penguinEntries = entries(PENGUIN_SOUVENIRS);
+  const destinations = {
+    ...Object.fromEntries(entries(JADE_RABBITS).map((e) => [e, 'The Moon'])),
+    ...Object.fromEntries(penguinEntries.map((e) => [e, 'Europa'])),
+  };
+
+  it('groups checklists by destination, with found / total per destination', () => {
+    const groups = buildChecklistGroups(input(), destinations);
+
+    expect(groups.map((g) => g.destination)).toEqual(['Europa', 'The Moon']);
+    expect(groups.find((g) => g.destination === 'The Moon')).toMatchObject({ found: 4, total: 9, complete: false });
+    expect(groups.find((g) => g.destination === 'Europa')!.checklists.map((c) => c.name)).toEqual(['Penguin Souvenirs']);
+  });
+
+  it('splits a checklist spanning several destinations, keeping each part its own entries', () => {
+    // Like Region Chests: the first 3 penguins in one place, the rest in another.
+    const split = { ...destinations, ...Object.fromEntries(penguinEntries.slice(0, 3).map((e) => [e, 'Neomuna'])) };
+    const groups = buildChecklistGroups(input(), split);
+
+    const neomuna = groups.find((g) => g.destination === 'Neomuna')!;
+    const europa = groups.find((g) => g.destination === 'Europa')!;
+    expect(neomuna.checklists[0]).toMatchObject({ name: 'Penguin Souvenirs', found: 3, total: 3, complete: true });
+    expect(europa.checklists[0]).toMatchObject({ name: 'Penguin Souvenirs', found: 0, total: 6, complete: false });
+  });
+
+  it('puts finished destinations last and entries with no known destination under "Other", after the rest', () => {
+    const allPenguins = penguinEntries.map((_, i) => i);
+    const groups = buildChecklistGroups(
+      input({ profileChecklists: { [PENGUIN_SOUVENIRS]: foundAt(PENGUIN_SOUVENIRS, ...allPenguins) } }),
+      Object.fromEntries(penguinEntries.map((e) => [e, 'Europa'])), // rabbits unmapped
+    );
+
+    expect(groups.map((g) => [g.destination, g.complete])).toEqual([
+      ['Other', false],
+      ['Europa', true],
+    ]);
   });
 });
 

@@ -1,23 +1,48 @@
-import type { ChecklistView } from './progress/checklists';
+import type { ChecklistView, DestinationGroup } from './progress/checklists';
+import { useOpenDestinations } from './useOpenDestinations';
 
-export function ChecklistsView({ checklists, hideCompleted }: { checklists: ChecklistView[]; hideCompleted: boolean }) {
-  const shown = hideCompleted ? checklists.filter((c) => !c.complete) : checklists;
+export function ChecklistsView({ groups, hideCompleted }: { groups: DestinationGroup[]; hideCompleted: boolean }) {
+  const [openDestinations, setDestinationOpen] = useOpenDestinations();
+  const shown = hideCompleted
+    ? groups
+        .filter((g) => !g.complete)
+        .map((g) => ({ ...g, checklists: g.checklists.filter((c) => !c.complete) }))
+    : groups;
   return (
     <>
       <p className="page-intro">
-        Bungie's checklists, ticked off from your profile. Items are numbered the way Bungie numbers them; Bungie doesn't
-        say where each one is.
+        Bungie's checklists by destination, ticked off from your profile. Tap a destination to open it. Items are numbered the way Bungie numbers them;
+        some names say where they are, most don't.
       </p>
-      {shown.length === 0 && checklists.length > 0 && (
+      {shown.length === 0 && groups.length > 0 && (
         <p className="all-done">Every checklist is complete. Turn off "Hide completed" to see them.</p>
       )}
-      <ul className="checklist-list">
-        {shown.map((c) => (
-          <li key={c.hash} className="checklist" data-complete={c.complete}>
-            <Checklist checklist={c} />
-          </li>
-        ))}
-      </ul>
+      {shown.map((group) => (
+        <details
+          key={group.destination}
+          className="destination"
+          open={openDestinations.has(group.destination)}
+          onToggle={(e) => setDestinationOpen(group.destination, e.currentTarget.open)}
+          data-complete={group.complete}
+        >
+          <summary>
+            <h2>{group.destination}</h2>
+            <span className="destination-count">
+              {group.complete ? 'All found' : `${group.found} / ${group.total}`}
+            </span>
+            <span className="card-bar" aria-hidden>
+              <span style={{ width: `${Math.floor((group.found / group.total) * 100)}%` }} />
+            </span>
+          </summary>
+          <ul className="checklist-list">
+            {group.checklists.map((c) => (
+              <li key={c.hash} className="checklist" data-complete={c.complete}>
+                <Checklist checklist={c} />
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
     </>
   );
 }
@@ -33,7 +58,7 @@ export function Checklist({ checklist, compact = false }: { checklist: Checklist
             {name}: {found} / {total} found
           </p>
         ) : (
-          <h2>{name}</h2>
+          <h3>{name}</h3>
         )}
         {character && (
           <span className="character-label" title="Per-character checklist: showing your character with the most found">
