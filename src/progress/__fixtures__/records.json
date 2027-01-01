@@ -1,0 +1,2027 @@
+{
+  "284821378": {
+    "displayProperties": {
+      "description": "Collect and mount all unique Lucent Moths in the Throne World.",
+      "name": "Lepidopterist",
+      "icon": "/common/destiny2_content/icons/f601e62a234ec8ebd697b050eb86960d.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 0,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [
+        {
+          "intervalObjectiveHash": 2765699163,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 2765699162,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 2765699161,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 2765699160,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 2765699167,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 2765699166,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 2765699165,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 2765699164,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 2765699155,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 2765699154,
+          "intervalScoreValue": 10
+        }
+      ],
+      "intervalRewards": [
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2732866526,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2732866526,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2732866526,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2732866526,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2732866526,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2732866526,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2732866526,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2732866526,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2732866526,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2732866526,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        }
+      ],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      3880215604,
+      3061040177
+    ],
+    "hash": 284821378,
+    "index": 1913,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "326379752": {
+    "displayProperties": {
+      "description": "Claim all Rank rewards from Fynch.",
+      "name": "Buddy Up",
+      "icon": "/common/destiny2_content/icons/0e888294099a744d0a42bfaa7bf1d216.png",
+      "iconHash": 0,
+      "iconSequences": [
+        {
+          "frames": [
+            "/common/destiny2_content/icons/0e888294099a744d0a42bfaa7bf1d216.png"
+          ]
+        },
+        {
+          "frames": [
+            "/common/destiny2_content/icons/76fe602c3686835034faaa918ec50c20.png"
+          ]
+        }
+      ],
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [
+      2737814597
+    ],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 25,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [],
+      "intervalRewards": [],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      3333204392,
+      3061040177,
+      1210906308
+    ],
+    "hash": 326379752,
+    "index": 1881,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "531928770": {
+    "displayProperties": {
+      "description": "Complete any campaign mission on Master difficulty.",
+      "name": "Master of Truth",
+      "icon": "/common/destiny2_content/icons/0e888294099a744d0a42bfaa7bf1d216.png",
+      "iconHash": 0,
+      "iconSequences": [
+        {
+          "frames": [
+            "/common/destiny2_content/icons/0e888294099a744d0a42bfaa7bf1d216.png"
+          ]
+        },
+        {
+          "frames": [
+            "/common/destiny2_content/icons/76fe602c3686835034faaa918ec50c20.png"
+          ]
+        }
+      ],
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [
+      2948687003
+    ],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 10,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [],
+      "intervalRewards": [],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      882064875,
+      3061040177
+    ],
+    "hash": 531928770,
+    "index": 1826,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "798400497": {
+    "displayProperties": {
+      "description": "Complete all Exo Challenges.",
+      "name": "Training Complete",
+      "icon": "/common/destiny2_content/icons/842f32c6ea265df69715195aa5f9edf2.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [
+      4030109666,
+      4030109667,
+      4030109664
+    ],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 25,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [],
+      "intervalRewards": [],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [
+      {
+        "itemHash": 754348262,
+        "quantity": 1,
+        "hasConditionalVisibility": false
+      }
+    ],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      2322553724,
+      79180995
+    ],
+    "hash": 798400497,
+    "index": 1623,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "801645632": {
+    "displayProperties": {
+      "description": "Complete the exotic quest \"Of Queens And Worms\"",
+      "name": "Of Queens And Worms",
+      "icon": "/common/destiny2_content/icons/9e6c42c7427efa14f50279d761744e38.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [
+      49773165
+    ],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 5,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [],
+      "intervalRewards": [],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      1346478920,
+      3061040177
+    ],
+    "hash": 801645632,
+    "index": 1905,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "860708386": {
+    "displayProperties": {
+      "description": "Complete any Europa Lost Sector on Master difficulty without a fireteam.",
+      "name": "Solo Lost Sector Mastery",
+      "icon": "/common/destiny2_content/icons/0e096fc6af03d3692950c8bf6e015b67.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [
+      908423035
+    ],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 5,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [],
+      "intervalRewards": [],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      3692479600,
+      79180995
+    ],
+    "hash": 860708386,
+    "index": 1606,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1006785931": {
+    "displayProperties": {
+      "description": "Trophies from the Throne World.",
+      "name": "Throne World Collector",
+      "icon": "/common/destiny2_content/icons/f1c04c7a0040bef32b308220dca2a81b.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [
+      473977680
+    ],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 0,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [],
+      "intervalRewards": [],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      3061040177
+    ],
+    "hash": 1006785931,
+    "index": 5459,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1121652081": {
+    "displayProperties": {
+      "description": "Complete all the Augment Triumphs.",
+      "name": "Augmented Obsession",
+      "icon": "/common/destiny2_content/icons/f601e62a234ec8ebd697b050eb86960d.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 1,
+    "objectiveHashes": [
+      2181119074,
+      2181119075,
+      2181119072,
+      2181119073,
+      2181119078,
+      2181119079,
+      2181119076,
+      2181119077
+    ],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 0,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [],
+      "intervalRewards": [],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [
+      {
+        "itemHash": 754348266,
+        "quantity": 1,
+        "hasConditionalVisibility": false
+      },
+      {
+        "itemHash": 4001943848,
+        "quantity": 1,
+        "hasConditionalVisibility": false
+      }
+    ],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      2322553724,
+      79180995
+    ],
+    "hash": 1121652081,
+    "index": 1627,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1336410330": {
+    "displayProperties": {
+      "description": "As a fireteam, defeat Fallen Brigs as part of the \"Crux Convergence\" public event.",
+      "name": "Fallen Brig Brigade",
+      "icon": "/common/destiny2_content/icons/b34f135ab0733c81509660530e58c5b0.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 0,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [
+        {
+          "intervalObjectiveHash": 1694576579,
+          "intervalScoreValue": 50
+        },
+        {
+          "intervalObjectiveHash": 1694576578,
+          "intervalScoreValue": 25
+        },
+        {
+          "intervalObjectiveHash": 1694576577,
+          "intervalScoreValue": 15
+        },
+        {
+          "intervalObjectiveHash": 1694576576,
+          "intervalScoreValue": 10
+        }
+      ],
+      "intervalRewards": [
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 754348256,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        }
+      ],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      3692479600,
+      79180995
+    ],
+    "hash": 1336410330,
+    "index": 1600,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1363459558": {
+    "displayProperties": {
+      "description": "Complete any Empire Hunt on Master difficulty.",
+      "name": "Master of the Hunt",
+      "icon": "/common/destiny2_content/icons/6cd4ae31f394d957d1205c6be7f77697.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [
+      945838679
+    ],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 10,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [],
+      "intervalRewards": [],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [
+      {
+        "itemHash": 1230660640,
+        "quantity": 1,
+        "hasConditionalVisibility": false
+      }
+    ],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      135736218,
+      79180995
+    ],
+    "hash": 1363459558,
+    "index": 1552,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1585342602": {
+    "displayProperties": {
+      "description": "Craft all Wellspring and Throne World weapons.",
+      "name": "Hardware of the Throne",
+      "icon": "/common/destiny2_content/icons/0e888294099a744d0a42bfaa7bf1d216.png",
+      "iconHash": 0,
+      "iconSequences": [
+        {
+          "frames": [
+            "/common/destiny2_content/icons/0e888294099a744d0a42bfaa7bf1d216.png"
+          ]
+        },
+        {
+          "frames": [
+            "/common/destiny2_content/icons/76fe602c3686835034faaa918ec50c20.png"
+          ]
+        }
+      ],
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [
+      3447320499
+    ],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 25,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [],
+      "intervalRewards": [],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      3333204392,
+      3061040177
+    ],
+    "hash": 1585342602,
+    "index": 1882,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1726056119": {
+    "displayProperties": {
+      "description": "Complete all Tier III Sabotage quests from Variks.",
+      "name": "Masterful Saboteur",
+      "icon": "/common/destiny2_content/icons/1bec7f86912cc0b39e03a6387c0d60bc.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [
+      10279812
+    ],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 25,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [],
+      "intervalRewards": [],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [
+      {
+        "itemHash": 3911587630,
+        "quantity": 1,
+        "hasConditionalVisibility": false
+      }
+    ],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      148653552,
+      79180995
+    ],
+    "hash": 1726056119,
+    "index": 1620,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1845356175": {
+    "displayProperties": {
+      "description": "Defeat Champions in Throne World Lost Sectors on any difficulty.",
+      "name": "World Champions",
+      "icon": "/common/destiny2_content/icons/0e888294099a744d0a42bfaa7bf1d216.png",
+      "iconHash": 0,
+      "iconSequences": [
+        {
+          "frames": [
+            "/common/destiny2_content/icons/0e888294099a744d0a42bfaa7bf1d216.png"
+          ]
+        },
+        {
+          "frames": [
+            "/common/destiny2_content/icons/76fe602c3686835034faaa918ec50c20.png"
+          ]
+        }
+      ],
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 0,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [
+        {
+          "intervalObjectiveHash": 1006958764,
+          "intervalScoreValue": 15
+        },
+        {
+          "intervalObjectiveHash": 1006958765,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 1006958766,
+          "intervalScoreValue": 5
+        }
+      ],
+      "intervalRewards": [
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": []
+        }
+      ],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      3333204392,
+      3061040177
+    ],
+    "hash": 1845356175,
+    "index": 1884,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2379995968": {
+    "displayProperties": {
+      "description": "Complete \"Born in Darkness.\"",
+      "name": "Born in Darkness",
+      "icon": "/common/destiny2_content/icons/1bec7f86912cc0b39e03a6387c0d60bc.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 0,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [
+        {
+          "intervalObjectiveHash": 963229549,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 963229548,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 963229551,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 963229550,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 963229545,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 963229544,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 963229547,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 963229546,
+          "intervalScoreValue": 5
+        }
+      ],
+      "intervalRewards": [
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 3410850054,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 3410850054,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 3410850054,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 3410850054,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 3410850054,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 3410850054,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 3410850054,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 754348258,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            },
+            {
+              "itemHash": 3410850054,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        }
+      ],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      148653552,
+      79180995
+    ],
+    "hash": 2379995968,
+    "index": 1621,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2848107062": {
+    "displayProperties": {
+      "description": "Close all Darkness Rifts in the Throne World.",
+      "name": "No Peeking",
+      "icon": "/common/destiny2_content/icons/f601e62a234ec8ebd697b050eb86960d.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 0,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [
+        {
+          "intervalObjectiveHash": 3466085223,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 3466085222,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 3466085221,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 3466085220,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 3466085219,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 3466085218,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 3466085217,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 3466085216,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 3466085231,
+          "intervalScoreValue": 10
+        },
+        {
+          "intervalObjectiveHash": 3466085230,
+          "intervalScoreValue": 10
+        }
+      ],
+      "intervalRewards": [
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": []
+        },
+        {
+          "intervalRewardItems": []
+        }
+      ],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      3880215604,
+      3061040177
+    ],
+    "hash": 2848107062,
+    "index": 1912,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2949079885": {
+    "displayProperties": {
+      "description": "Trophies from Europa.",
+      "name": "Europan Collector",
+      "icon": "/common/destiny2_content/icons/3204247f90f42864abbd718a9ab54976.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [
+      525930822
+    ],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 0,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [],
+      "intervalRewards": [],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      79180995
+    ],
+    "hash": 2949079885,
+    "index": 5423,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3444043369": {
+    "displayProperties": {
+      "description": "Complete \"Report: REVERSE-LURE.\"",
+      "name": "Report: REVERSE-LURE",
+      "icon": "/common/destiny2_content/icons/9e6c42c7427efa14f50279d761744e38.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [
+      1907139786
+    ],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 10,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [],
+      "intervalRewards": [],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      1346478920,
+      3061040177
+    ],
+    "hash": 3444043369,
+    "index": 1904,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3725180136": {
+    "displayProperties": {
+      "description": "A penguin toy given to the children of Eventide, courtesy of Mr. Clovis Bray. We should reunite this one with its friends.",
+      "name": "Reuniting the Eventide Rookery",
+      "icon": "/common/destiny2_content/icons/f601e62a234ec8ebd697b050eb86960d.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 0,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [
+        {
+          "intervalObjectiveHash": 2238552133,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2238552132,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2238552135,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2238552134,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2238552129,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2238552128,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2238552131,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2238552130,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2238552141,
+          "intervalScoreValue": 5
+        }
+      ],
+      "intervalRewards": [
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2089583446,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2089583446,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2089583446,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2089583446,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2089583446,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2089583446,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2089583446,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 2089583446,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 754348263,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            },
+            {
+              "itemHash": 3089508706,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            },
+            {
+              "itemHash": 2089583446,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        }
+      ],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      2322553724,
+      79180995
+    ],
+    "hash": 3725180136,
+    "index": 1624,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3759075039": {
+    "displayProperties": {
+      "description": "Find all Entropic Shards scattered across Europa.",
+      "name": "Studying Darkness",
+      "icon": "/common/destiny2_content/icons/f601e62a234ec8ebd697b050eb86960d.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 0,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [
+        {
+          "intervalObjectiveHash": 1949826300,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 1949826301,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 1949826302,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 1949826303,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 1949826296,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 1949826297,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 1949826298,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 1949826299,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 1949826292,
+          "intervalScoreValue": 5
+        }
+      ],
+      "intervalRewards": [
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 4160345164,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 4160345164,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 4160345164,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 4160345164,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 4160345164,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 4160345164,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 4160345164,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 4160345164,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 754348260,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            },
+            {
+              "itemHash": 4160345164,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        }
+      ],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      2322553724,
+      79180995
+    ],
+    "hash": 3759075039,
+    "index": 1625,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3932088927": {
+    "displayProperties": {
+      "description": "Find all dead Exo collectibles hidden across Europa.",
+      "name": "Salvage the Past",
+      "icon": "/common/destiny2_content/icons/f601e62a234ec8ebd697b050eb86960d.png",
+      "iconHash": 0,
+      "hasIcon": true
+    },
+    "scope": 0,
+    "objectiveHashes": [],
+    "recordValueStyle": 0,
+    "forTitleGilding": false,
+    "shouldShowLargeIcons": false,
+    "titleInfo": {
+      "hasTitle": false
+    },
+    "completionInfo": {
+      "partialCompletionObjectiveCountThreshold": 0,
+      "ScoreValue": 0,
+      "shouldFireToast": true,
+      "toastStyle": 1
+    },
+    "stateInfo": {
+      "featuredPriority": 2147483647,
+      "obscuredName": "",
+      "obscuredDescription": "",
+      "completeUnlockHash": 0,
+      "claimedUnlockHash": 0,
+      "completedCounterUnlockValueHash": 0
+    },
+    "requirements": {
+      "entitlementUnavailableMessage": ""
+    },
+    "expirationInfo": {
+      "hasExpiration": false,
+      "description": ""
+    },
+    "intervalInfo": {
+      "intervalObjectives": [
+        {
+          "intervalObjectiveHash": 2338880380,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2338880381,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2338880382,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2338880383,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2338880376,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2338880377,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2338880378,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2338880379,
+          "intervalScoreValue": 5
+        },
+        {
+          "intervalObjectiveHash": 2338880372,
+          "intervalScoreValue": 5
+        }
+      ],
+      "intervalRewards": [
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 1678130703,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 1678130703,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 1678130703,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 1678130703,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 1678130703,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 1678130703,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 1678130703,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 1678130703,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        },
+        {
+          "intervalRewardItems": [
+            {
+              "itemHash": 754348261,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            },
+            {
+              "itemHash": 3089508707,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            },
+            {
+              "itemHash": 1678130703,
+              "quantity": 1,
+              "hasConditionalVisibility": false
+            }
+          ]
+        }
+      ],
+      "originalObjectiveArrayInsertionIndex": 0,
+      "isIntervalVersionedFromNormalRecord": false
+    },
+    "rewardItems": [],
+    "anyRewardHasConditionalVisibility": false,
+    "recordTypeName": "Triumphs",
+    "presentationNodeType": 3,
+    "traitIds": [],
+    "traitHashes": [],
+    "parentNodeHashes": [
+      2322553724,
+      79180995
+    ],
+    "hash": 3932088927,
+    "index": 1626,
+    "redacted": false,
+    "blacklisted": false
+  }
+}

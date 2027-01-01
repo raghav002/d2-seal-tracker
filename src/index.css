@@ -20,7 +20,8 @@ main {
   gap: 12px;
 }
 
-.seal-card {
+.seal-card,
+a.seal-card {
   border: 1px solid #ccc;
   border-radius: 6px;
   padding: 12px;
@@ -34,4 +35,80 @@ main {
 
 .seal-card p {
   margin: 0;
+}
+
+.seal-grid li {
+  display: flex;
+}
+
+a.seal-card {
+  display: block;
+  width: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.seal-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.seal-header h2 {
+  margin: 0;
+}
+
+.triumph-list,
+.objective-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.triumph {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid #ddd;
+}
+
+.triumph[data-complete='true'] {
+  opacity: 0.6;
+}
+
+.triumph-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.triumph h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.triumph-description {
+  margin: 4px 0 8px;
+  font-size: 0.9rem;
+}
+
+.done-label {
+  font-size: 0.75rem;
+  font-weight: normal;
+}
+
+.objective-list li {
+  padding: 2px 0;
+}
+
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.progress progress {
+  flex: 1;
+  max-width: 240px;
 }

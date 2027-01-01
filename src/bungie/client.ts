@@ -3,12 +3,21 @@ import type {
   BungieResponse,
   CoreSettings,
   ManifestInfo,
+  ObjectiveTable,
   PresentationNodeTable,
   ProfileResponse,
+  RecordTable,
   UserInfoCard,
 } from './types';
 
 export const BUNGIE_ORIGIN = 'https://www.bungie.net';
+
+/** The manifest definition tables this app reads, by Bungie's table name. */
+export interface DefinitionTables {
+  DestinyPresentationNodeDefinition: PresentationNodeTable;
+  DestinyRecordDefinition: RecordTable;
+  DestinyObjectiveDefinition: ObjectiveTable;
+}
 
 export class BungieApiError extends Error {
   constructor(
@@ -48,13 +57,16 @@ export class BungieClient {
   }
 
   /** Downloads one definition table (e.g. DestinyPresentationNodeDefinition) from the manifest. */
-  async getPresentationNodes(manifest: ManifestInfo): Promise<PresentationNodeTable> {
-    const path = manifest.jsonWorldComponentContentPaths.en?.DestinyPresentationNodeDefinition;
-    if (!path) throw new BungieApiError('Manifest has no presentation node table.', 'ManifestIncomplete');
+  async getDefinitionTable<K extends keyof DefinitionTables>(
+    manifest: ManifestInfo,
+    table: K,
+  ): Promise<DefinitionTables[K]> {
+    const path = manifest.jsonWorldComponentContentPaths.en?.[table];
+    if (!path) throw new BungieApiError(`Manifest has no ${table} table.`, 'ManifestIncomplete');
     // Static content: no API key, so the browser doesn't need a CORS preflight.
     const res = await fetch(BUNGIE_ORIGIN + path);
     if (!res.ok) throw new BungieApiError(`Definition download failed (HTTP ${res.status}).`, 'HttpError');
-    return res.json() as Promise<PresentationNodeTable>;
+    return res.json() as Promise<DefinitionTables[K]>;
   }
 
   /** Resolves a Bungie name like "Guardian#1234" to the player's primary Destiny membership. */

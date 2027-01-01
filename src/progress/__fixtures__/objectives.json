@@ -1,0 +1,2990 @@
+{
+  "10279812": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 7,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "Tier III",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 10279812,
+    "index": 2831,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "49773165": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "Quest completed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 49773165,
+    "index": 3280,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "473977680": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 473977680,
+    "index": 5634,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "525930822": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 525930822,
+    "index": 5614,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "908423035": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "Lost Sector completed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 908423035,
+    "index": 2817,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "945838679": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "Elective-difficulty hunt completed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 945838679,
+    "index": 2682,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "963229544": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 6,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "\"Born in Darkness\" completed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 963229544,
+    "index": 2837,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "963229545": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 5,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "\"Born in Darkness\" completed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 963229545,
+    "index": 2836,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "963229546": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 8,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "\"Born in Darkness\" completed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 963229546,
+    "index": 2839,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "963229547": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 7,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "\"Born in Darkness\" completed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 963229547,
+    "index": 2838,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "963229548": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 2,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "\"Born in Darkness\" completed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 963229548,
+    "index": 2833,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "963229549": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "\"Born in Darkness\" completed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 963229549,
+    "index": 2832,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "963229550": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 4,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "\"Born in Darkness\" completed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 963229550,
+    "index": 2835,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "963229551": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 3,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "\"Born in Darkness\" completed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 963229551,
+    "index": 2834,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1006958764": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 10,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Champions",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": true,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1006958764,
+    "index": 3256,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1006958765": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 25,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Champions",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": true,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1006958765,
+    "index": 3257,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1006958766": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 50,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Champions",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": true,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1006958766,
+    "index": 3258,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1694576576": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 50,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "Fallen Brigs defeated",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1694576576,
+    "index": 2803,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1694576577": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 25,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "Fallen Brigs defeated",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1694576577,
+    "index": 2802,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1694576578": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 15,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "Fallen Brigs defeated",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1694576578,
+    "index": 2801,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1694576579": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 10,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "Fallen Brigs defeated",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1694576579,
+    "index": 2800,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1907139786": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "Quest completed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1907139786,
+    "index": 3279,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1949826292": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 9,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Entropic Shards collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1949826292,
+    "index": 2861,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1949826296": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 5,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Entropic Shards collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1949826296,
+    "index": 2857,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1949826297": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 6,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Entropic Shards collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1949826297,
+    "index": 2858,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1949826298": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 7,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Entropic Shards collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1949826298,
+    "index": 2859,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1949826299": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 8,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Entropic Shards collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1949826299,
+    "index": 2860,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1949826300": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Entropic Shards collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1949826300,
+    "index": 2853,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1949826301": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 2,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Entropic Shards collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1949826301,
+    "index": 2854,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1949826302": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 3,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Entropic Shards collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1949826302,
+    "index": 2855,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "1949826303": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 4,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Entropic Shards collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 1949826303,
+    "index": 2856,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2181119072": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 2,
+    "progressDescription": "Augment: Creation",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 2,
+    "inProgressValueStyle": 2,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2181119072,
+    "index": 2873,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2181119073": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 2,
+    "progressDescription": "Augment: Riis-Reborn Approach",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 2,
+    "inProgressValueStyle": 2,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2181119073,
+    "index": 2874,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2181119074": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 2,
+    "progressDescription": "Augment: Bray Exoscience",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 2,
+    "inProgressValueStyle": 2,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2181119074,
+    "index": 2871,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2181119075": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 2,
+    "progressDescription": "Augment: Eternity",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 2,
+    "inProgressValueStyle": 2,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2181119075,
+    "index": 2872,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2181119076": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 2,
+    "progressDescription": "Augment: Nexus",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 2,
+    "inProgressValueStyle": 2,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2181119076,
+    "index": 2877,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2181119077": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 2,
+    "progressDescription": "Augment: Well of Infinitude",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 2,
+    "inProgressValueStyle": 2,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2181119077,
+    "index": 2878,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2181119078": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 2,
+    "progressDescription": "Augment: Technocrat's Iron",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 2,
+    "inProgressValueStyle": 2,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2181119078,
+    "index": 2875,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2181119079": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 2,
+    "progressDescription": "Augment: Kell's Rising",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 2,
+    "inProgressValueStyle": 2,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2181119079,
+    "index": 2876,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2238552128": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 6,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Penguins placed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2238552128,
+    "index": 2849,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2238552129": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 5,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Penguins placed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2238552129,
+    "index": 2848,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2238552130": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 8,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Penguins placed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2238552130,
+    "index": 2851,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2238552131": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 7,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Penguins placed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2238552131,
+    "index": 2850,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2238552132": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 2,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Penguins placed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2238552132,
+    "index": 2845,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2238552133": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Penguins placed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2238552133,
+    "index": 2844,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2238552134": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 4,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Penguins placed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2238552134,
+    "index": 2847,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2238552135": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 3,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Penguins placed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2238552135,
+    "index": 2846,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2238552141": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 9,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Penguins placed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2238552141,
+    "index": 2852,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2338880372": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 9,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Dead Exos collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2338880372,
+    "index": 2870,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2338880376": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 5,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Dead Exos collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2338880376,
+    "index": 2866,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2338880377": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 6,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Dead Exos collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2338880377,
+    "index": 2867,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2338880378": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 7,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Dead Exos collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2338880378,
+    "index": 2868,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2338880379": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 8,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Dead Exos collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2338880379,
+    "index": 2869,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2338880380": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Dead Exos collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2338880380,
+    "index": 2862,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2338880381": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 2,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Dead Exos collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2338880381,
+    "index": 2863,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2338880382": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 3,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Dead Exos collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2338880382,
+    "index": 2864,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2338880383": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 4,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Dead Exos collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2338880383,
+    "index": 2865,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2737814597": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 14,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Rewards claimed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2737814597,
+    "index": 3251,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2765699154": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 10,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Lucent Moths collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2765699154,
+    "index": 3317,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2765699155": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 9,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Lucent Moths collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2765699155,
+    "index": 3316,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2765699160": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 4,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Lucent Moths collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2765699160,
+    "index": 3311,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2765699161": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 3,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Lucent Moths collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2765699161,
+    "index": 3310,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2765699162": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 2,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Lucent Moths collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2765699162,
+    "index": 3309,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2765699163": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Lucent Moths collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2765699163,
+    "index": 3308,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2765699164": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 8,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Lucent Moths collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2765699164,
+    "index": 3315,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2765699165": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 7,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Lucent Moths collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2765699165,
+    "index": 3314,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2765699166": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 6,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Lucent Moths collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2765699166,
+    "index": 3313,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2765699167": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 5,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Lucent Moths collected",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2765699167,
+    "index": 3312,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "2948687003": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "Mission completed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 2948687003,
+    "index": 3107,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3447320499": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 9,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Weapons crafted",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 3447320499,
+    "index": 3252,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3466085216": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 8,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Darkness Rifts closed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 3466085216,
+    "index": 3305,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3466085217": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 7,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Darkness Rifts closed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 3466085217,
+    "index": 3304,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3466085218": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 6,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Darkness Rifts closed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 3466085218,
+    "index": 3303,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3466085219": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 5,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Darkness Rifts closed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 3466085219,
+    "index": 3302,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3466085220": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 4,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Darkness Rifts closed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 3466085220,
+    "index": 3301,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3466085221": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 3,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Darkness Rifts closed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 3466085221,
+    "index": 3300,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3466085222": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 2,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Darkness Rifts closed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 3466085222,
+    "index": 3299,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3466085223": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Darkness Rifts closed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 3466085223,
+    "index": 3298,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3466085230": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 10,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Darkness Rifts closed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 3466085230,
+    "index": 3307,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "3466085231": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 9,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 1,
+    "progressDescription": "Darkness Rifts closed",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 1,
+    "inProgressValueStyle": 1,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 3466085231,
+    "index": 3306,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "4030109664": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "Simulation: Agility",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 4030109664,
+    "index": 2843,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "4030109666": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "Simulation: Safeguard",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 4030109666,
+    "index": 2841,
+    "redacted": false,
+    "blacklisted": false
+  },
+  "4030109667": {
+    "displayProperties": {
+      "description": "",
+      "name": "",
+      "iconHash": 0,
+      "hasIcon": false
+    },
+    "unlockValueHash": 0,
+    "completionValue": 1,
+    "scope": 3,
+    "locationHash": 0,
+    "allowNegativeValue": false,
+    "allowValueChangeWhenCompleted": false,
+    "isCountingDownward": false,
+    "valueStyle": 0,
+    "progressDescription": "Simulation: Survival",
+    "perks": {
+      "perkHash": 0,
+      "style": 0
+    },
+    "stats": {
+      "style": 0
+    },
+    "minimumVisibilityThreshold": -2147483648,
+    "allowOvercompletion": false,
+    "showValueOnComplete": false,
+    "isDisplayOnlyObjective": false,
+    "completedValueStyle": 0,
+    "inProgressValueStyle": 0,
+    "uiLabel": "",
+    "uiStyle": 0,
+    "hash": 4030109667,
+    "index": 2842,
+    "redacted": false,
+    "blacklisted": false
+  }
+}

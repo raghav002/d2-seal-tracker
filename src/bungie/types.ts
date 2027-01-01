@@ -29,6 +29,27 @@ export interface PresentationNodeDefinition {
 
 export type PresentationNodeTable = Record<string, PresentationNodeDefinition>;
 
+export interface RecordDefinition {
+  hash: number;
+  displayProperties: DisplayProperties;
+  /** 0 = profile-wide, 1 = tracked per character. */
+  scope: number;
+  objectiveHashes?: number[];
+  intervalInfo?: { intervalObjectives: { intervalObjectiveHash: number }[] };
+  stateInfo?: { obscuredName: string; obscuredDescription: string };
+  redacted: boolean;
+}
+
+export type RecordTable = Record<string, RecordDefinition>;
+
+export interface ObjectiveDefinition {
+  hash: number;
+  progressDescription: string;
+  completionValue: number;
+}
+
+export type ObjectiveTable = Record<string, ObjectiveDefinition>;
+
 /** DestinyRecordState bit flags. */
 export const RecordState = {
   RecordRedeemed: 1,

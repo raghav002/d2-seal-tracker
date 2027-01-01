@@ -1,8 +1,12 @@
 import {
   RecordState,
+  type ObjectiveProgress,
+  type ObjectiveTable,
   type PresentationNodeTable,
   type RecordComponent,
   type RecordComponentMap,
+  type RecordDefinition,
+  type RecordTable,
 } from '../bungie/types';
 
 export interface SealProgressInput {
@@ -59,11 +63,130 @@ export function buildSealGrid(input: SealProgressInput): SealSummary[] {
   return seals.sort((a, b) => b.fractionComplete - a.fractionComplete);
 }
 
+export interface SealDetailInput extends SealProgressInput {
+  records: RecordTable;
+  objectives: ObjectiveTable;
+}
+
+export interface ObjectiveView {
+  hash: number;
+  label: string;
+  /** Capped at completionValue: Bungie can report overshoot (e.g. 2 of 1). */
+  progress: number;
+  completionValue: number;
+  complete: boolean;
+}
+
+/** How far a Triumph can be broken down: named Objectives, or a single counter. */
+export type TriumphBreakdown =
+  | { kind: 'objectives'; objectives: ObjectiveView[] }
+  | { kind: 'counter'; counter: ObjectiveView };
+
+export interface TriumphView {
+  hash: number;
+  name: string;
+  description: string;
+  icon: string | undefined;
+  complete: boolean;
+  breakdown: TriumphBreakdown;
+}
+
+export interface SealDetail {
+  seal: SealSummary;
+  triumphs: TriumphView[];
+}
+
+/** One Seal's Triumphs, broken down as far as the API allows, incomplete first. */
+export function buildSealDetail(input: SealDetailInput, sealHash: number): SealDetail | undefined {
+  const seal = buildSealGrid(input).find((s) => s.hash === sealHash);
+  const node = input.presentationNodes[sealHash];
+  if (!seal || !node) return undefined;
+
+  const triumphs = node.children.records
+    .map(({ recordHash }) => input.records[recordHash])
+    .filter((def) => def !== undefined)
+    .map((def) => buildTriumph(def, input));
+
+  // Stable sort: incomplete first, otherwise Bungie's order.
+  triumphs.sort((a, b) => Number(a.complete) - Number(b.complete));
+  return { seal, triumphs };
+}
+
+function buildTriumph(def: RecordDefinition, input: SealDetailInput): TriumphView {
+  const component = pickRecordComponent(def.hash, input);
+  const complete = isComplete(component);
+  return {
+    hash: def.hash,
+    name: def.displayProperties.name,
+    description: def.displayProperties.description,
+    icon: def.displayProperties.hasIcon ? def.displayProperties.icon : undefined,
+    complete,
+    breakdown: buildBreakdown(def, component, complete, input.objectives),
+  };
+}
+
+function buildBreakdown(
+  def: RecordDefinition,
+  component: RecordComponent | undefined,
+  complete: boolean,
+  objectiveDefs: ObjectiveTable,
+): TriumphBreakdown {
+  const objectiveHashes = def.objectiveHashes ?? [];
+  const view = (hash: number, progressList: ObjectiveProgress[] | undefined): ObjectiveView => {
+    const live = progressList?.find((o) => o.objectiveHash === hash);
+    const objectiveDef = objectiveDefs[hash];
+    const completionValue = live?.completionValue ?? objectiveDef?.completionValue ?? 1;
+    return {
+      hash,
+      label: objectiveDef?.progressDescription || def.displayProperties.name,
+      progress: Math.min(live?.progress ?? 0, completionValue),
+      completionValue,
+      complete: live?.complete ?? false,
+    };
+  };
+
+  if (objectiveHashes.length > 1) {
+    return { kind: 'objectives', objectives: objectiveHashes.map((h) => view(h, component?.objectives)) };
+  }
+  if (objectiveHashes.length === 1) {
+    return { kind: 'counter', counter: view(objectiveHashes[0], component?.objectives) };
+  }
+
+  // Tiered Triumphs count one thing in stages; the final stage is the full target.
+  const intervals = def.intervalInfo?.intervalObjectives ?? [];
+  if (intervals.length > 0) {
+    const finalStage = intervals[intervals.length - 1].intervalObjectiveHash;
+    return { kind: 'counter', counter: view(finalStage, component?.intervalObjectives) };
+  }
+
+  // No objectives at all: all we know is whether it's done.
+  const counter = { hash: def.hash, label: def.displayProperties.name, completionValue: 1 };
+  return { kind: 'counter', counter: { ...counter, progress: complete ? 1 : 0, complete } };
+}
+
+/**
+ * The record state to show for a Triumph: the profile-wide one, or for per-character
+ * Triumphs a character that has completed it (else the first character that has it).
+ */
+function pickRecordComponent(recordHash: number, input: SealProgressInput): RecordComponent | undefined {
+  const profile = input.profileRecords?.[recordHash];
+  if (profile) return profile;
+  const onCharacters = Object.values(input.characterRecords ?? {})
+    .map((c) => c.records[recordHash])
+    .filter((r) => r !== undefined);
+  return onCharacters.find(isComplete) ?? onCharacters[0];
+}
+
+function isComplete(component: RecordComponent | undefined): boolean {
+  if (component === undefined) return false;
+  // Bungie leaves ObjectiveNotCompleted set on tiered Triumphs even once every stage is done
+  // (e.g. state 71 with all stages redeemed), so trust the final stage instead.
+  const stages = component.intervalObjectives ?? [];
+  if (stages.length > 0) return stages[stages.length - 1].complete;
+  return (component.state & RecordState.ObjectiveNotCompleted) === 0;
+}
+
 /** A Triumph is complete once its objectives are done, at profile level or on any character. */
 function isTriumphComplete(recordHash: number, input: SealProgressInput): boolean {
-  const states: (RecordComponent | undefined)[] = [
-    input.profileRecords?.[recordHash],
-    ...Object.values(input.characterRecords ?? {}).map((c) => c.records[recordHash]),
-  ];
-  return states.some((r) => r !== undefined && (r.state & RecordState.ObjectiveNotCompleted) === 0);
+  return isComplete(pickRecordComponent(recordHash, input));
 }
