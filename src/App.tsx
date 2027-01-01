@@ -1,15 +1,19 @@
-import { useEffect, useState } from 'react';
-import { BUNGIE_ORIGIN } from './bungie/client';
+import { useEffect, useMemo, useState } from 'react';
 import { readConfig } from './config';
-import { loadSealGrid, type SealGridData } from './loadSealGrid';
+import { loadTrackerData, type TrackerData } from './loadTrackerData';
+import { buildSealDetail, buildSealGrid } from './progress/sealProgress';
+import { SealDetailView } from './SealDetailView';
+import { SealGrid } from './SealGrid';
+import { useHashRoute } from './useHashRoute';
 
 type LoadState =
   | { status: 'loading' }
   | { status: 'error'; message: string }
-  | { status: 'ready'; data: SealGridData };
+  | { status: 'ready'; data: TrackerData };
 
 export function App() {
   const config = readConfig();
+  const route = useHashRoute();
   const [state, setState] = useState<LoadState>({ status: 'loading' });
 
   const apiKey = 'apiKey' in config ? config.apiKey : undefined;
@@ -18,7 +22,7 @@ export function App() {
   useEffect(() => {
     if (!apiKey || !bungieName) return;
     let cancelled = false;
-    loadSealGrid(apiKey, bungieName).then(
+    loadTrackerData(apiKey, bungieName).then(
       (data) => !cancelled && setState({ status: 'ready', data }),
       (err: unknown) =>
         !cancelled && setState({ status: 'error', message: err instanceof Error ? err.message : String(err) }),
@@ -27,6 +31,18 @@ export function App() {
       cancelled = true;
     };
   }, [apiKey, bungieName]);
+
+  const data = state.status === 'ready' ? state.data : undefined;
+  const seals = useMemo(() => (data ? buildSealGrid(data.progressInput) : []), [data]);
+  const detail = useMemo(
+    () => (data && route.page === 'seal' ? buildSealDetail(data.progressInput, route.sealHash) : undefined),
+    [data, route],
+  );
+
+  // Each screen starts at the top, like a page navigation.
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [route.page, route.page === 'seal' ? route.sealHash : 0]);
 
   if ('problems' in config) {
     return (
@@ -47,20 +63,10 @@ export function App() {
       <h1>D2 Seal Tracker</h1>
       {state.status === 'loading' && <p>Loading…</p>}
       {state.status === 'error' && <p role="alert">Couldn't load your Seals: {state.message}</p>}
-      {state.status === 'ready' && (
+      {data && (
         <>
-          <p>{state.data.playerName}</p>
-          <ul className="seal-grid">
-            {state.data.seals.map((seal) => (
-              <li key={seal.hash} className="seal-card">
-                {seal.icon && <img src={BUNGIE_ORIGIN + seal.icon} alt="" width={64} height={64} />}
-                <h2>{seal.name}</h2>
-                <p>
-                  {Math.floor(seal.fractionComplete * 100)}% · {seal.completedTriumphs}/{seal.totalTriumphs} Triumphs
-                </p>
-              </li>
-            ))}
-          </ul>
+          <p>{data.playerName}</p>
+          {route.page === 'grid' ? <SealGrid seals={seals} /> : <SealDetailView detail={detail} />}
         </>
       )}
     </main>
